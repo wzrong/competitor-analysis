@@ -8,7 +8,7 @@ hide:
 
 # 情报总览
 
-> 全站更新：2026-11-29 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-11-29，竞品 2026-11-23，市场 2026-07-26，AI 2026-11-29，政策 2026Q1Q2）
+> 全站更新：2026-11-30 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-11-30，竞品 2026-11-30，市场 2026-07-26，AI 2026-11-30，政策 2026Q1Q2）
 
 [:material-newspaper-variant-multiple: 查看今日情报概要](daily/latest.md){ .md-button .md-button--primary }
 
@@ -16,11 +16,11 @@ hide:
 
 [:material-database-search: __竞品库__<br><span class="home-metric-number">185</span> <span class="home-muted">家</span><br><span class="home-muted">Tier 1 · 11 / Tier 2 · 24 / 观察池 · 150+</span>](competitors/index.md)
 
-[:material-alert-decagram: __高威胁竞品__<br><span class="home-metric-number home-danger">10</span> <span class="home-danger-label">个重点</span><br><span class="home-muted">21世纪教育网 / 教习网 / 菁优网 / 正确云 / 希沃 / 猿辅导-飞象老师 / 智学网 / 金太阳·中课云 / 橡皮网 / 好未来-九章爱学</span>](monitor/index.md)
+[:material-alert-decagram: __高威胁竞品__<br><span class="home-metric-number home-danger">10</span> <span class="home-danger-label">个重点</span><br><span class="home-muted">21世纪教育网 / 教习网 / 希沃 / 菁优网 / 正确云 / 猿辅导-飞象老师 / 智学网 / 金太阳·中课云 / 橡皮网 / 好未来-九章爱学</span>](monitor/index.md)
 
-[:material-target-account: __应对建议（L9）__<br><span class="home-metric-number">63</span> <span class="home-muted">份 · 五线输出</span><br><span class="home-muted">简报 14 · Battlecard 14 · 话术 15 · 教研 15 · 运营 5</span>](actions/index.md)
+[:material-target-account: __应对建议（L9）__<br><span class="home-metric-number">64</span> <span class="home-muted">份 · 五线输出</span><br><span class="home-muted">简报 14 · Battlecard 14 · 话术 15 · 教研 16 · 运营 5</span>](actions/index.md)
 
-[:material-file-document-check: __政策解读__<br><span class="home-metric-number">35</span> <span class="home-muted">份</span><br><span class="home-muted">最新：区域政策对比-2026Q1Q2</span>](policy/index.md)
+[:material-file-document-check: __政策解读__<br><span class="home-metric-number">36</span> <span class="home-muted">份</span><br><span class="home-muted">最新：区域政策对比-2026Q1Q2</span>](policy/index.md)
 
 </div>
 
@@ -30,21 +30,21 @@ hide:
 <section class="home-panel latest-output" markdown>
 ## <span class="section-kicker section-kicker--new">NEW</span> 最新情报
 
-<a class="home-feed-item home-row--industry" href="industry/日情报/2026-11-29-行业日情报/">
+<a class="home-feed-item home-row--industry" href="industry/日情报/2026-11-30-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>2026-11-29-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="home-feed-item home-row--ai" href="ai-briefings/2026-11-29-AI每日简报/">
-  <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>2026-11-29-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
+  <span class="home-feed-body"><strong>2026-11-30-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
 <a class="home-feed-item home-row--competitor" href="monitor/">
   <span class="home-feed-tag home-feed-tag--competitor">竞品</span>
-  <span class="home-feed-body"><strong>2026-11-23-竞品周情报</strong><small>竞争分析 / 竞品周情报</small></span>
+  <span class="home-feed-body"><strong>2026-11-30-竞品周情报</strong><small>竞争分析 / 竞品周情报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
+<a class="home-feed-item home-row--ai" href="ai-briefings/2026-11-30-AI每日简报/">
+  <span class="home-feed-tag home-feed-tag--ai">AI</span>
+  <span class="home-feed-body"><strong>2026-11-30-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -68,33 +68,33 @@ hide:
 
 <div class="focus-list">
 
-<a class="focus-item home-row--industry" href="industry/日情报/2026-11-28-行业日情报/">
-  <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>AI教育灯塔计划</strong><small>来源：2026-11-28-行业日情报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--ai" href="ai-briefings/2026-11-29-AI每日简报/">
-  <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>8192 张昇腾训出 285B：中国电信把「训练手册」也一起开源了</strong><small>来源：2026-11-29-AI每日简报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--policy" href="policy/解读/2026-11-25-山东基础教育综合改革实施意见/">
-  <span class="home-feed-tag home-feed-tag--policy">政策</span>
-  <span class="home-feed-body"><strong>25-山东基础教育综合改革实施意见</strong><small>来源：2026-11-25-山东基础教育综合改革实施意见</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--competitor" href="monitor/2026-11-23-竞品周情报/">
+<a class="focus-item home-row--competitor" href="monitor/2026-11-30-竞品周情报/">
   <span class="home-feed-tag home-feed-tag--competitor">竞品</span>
-  <span class="home-feed-body"><strong>查看 2026-11-23-竞品周情报，跟踪 Tier...</strong><small>来源：2026-11-23-竞品周情报</small></span>
+  <span class="home-feed-body"><strong>查看 2026-11-30-竞品周情报，跟踪 Tier...</strong><small>来源：2026-11-30-竞品周情报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--industry" href="industry/日情报/2026-11-29-行业日情报/">
+<a class="focus-item home-row--policy" href="policy/解读/2026-11-27-推进技工教育高质量特色发展意见/">
+  <span class="home-feed-tag home-feed-tag--policy">政策</span>
+  <span class="home-feed-body"><strong>27-推进技工教育高质量特色发展意见</strong><small>来源：2026-11-27-推进技工教育高质量特色发展意见</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
+<a class="focus-item home-row--industry" href="industry/日情报/2026-11-30-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>五部门印发《关于进一步加强基础研究科普工作的意见》：科普纳入基础研究...</strong><small>来源：2026-11-29-行业日情报</small></span>
+  <span class="home-feed-body"><strong>腾讯 WorkBuddy 八个月复盘：日活破 1000 万、每天消耗...</strong><small>来源：2026-11-30-行业日情报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
+<a class="focus-item home-row--ai" href="ai-briefings/2026-11-30-AI每日简报/">
+  <span class="home-feed-tag home-feed-tag--ai">AI</span>
+  <span class="home-feed-body"><strong>DeepMind 的 RSI 坦白：Gemini 4 的跃升，一半功...</strong><small>来源：2026-11-30-AI每日简报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
+<a class="focus-item home-row--market" href="market/周报/2026-07-26-市场监测周报/">
+  <span class="home-feed-tag home-feed-tag--market">市场</span>
+  <span class="home-feed-body"><strong>黑龙江连续第 5 期零记录，且是全品类零记录</strong><small>来源：2026-07-26-市场监测周报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -121,21 +121,21 @@ hide:
   <span class="threat-level threat-level--high">高 ↑</span>
 </a>
 
+<a class="threat-row home-row--danger" href="competitors/seewo/">
+  <span class="threat-avatar threat-avatar--tone-3">希</span>
+  <span class="threat-body"><strong>希沃</strong><small>重要信号 · 硬件+AI备课/课堂 · 视源股份 · 2026-07-13 H1业绩预告+三次递表港交所（L1资本动态更新）</small></span>
+  <span class="threat-level threat-level--high">高 ↑</span>
+</a>
+
 <a class="threat-row home-row--danger" href="competitors/jyeoo/">
-  <span class="threat-avatar threat-avatar--tone-3">菁</span>
+  <span class="threat-avatar threat-avatar--tone-4">菁</span>
   <span class="threat-body"><strong>菁优网</strong><small>重要信号 · 资源/题库 · 菁优智慧教育 · 2026-05-23 四维度深度分析</small></span>
   <span class="threat-level threat-level--high">高 ↑</span>
 </a>
 
 <a class="threat-row home-row--danger" href="competitors/zhengqueyun/">
-  <span class="threat-avatar threat-avatar--tone-4">正</span>
+  <span class="threat-avatar threat-avatar--tone-5">正</span>
   <span class="threat-body"><strong>正确云</strong><small>重要信号 · 备课/备授课 · 北京正确教育 · 2026-05-23 四维度深度分析</small></span>
-  <span class="threat-level threat-level--high">高 ↑</span>
-</a>
-
-<a class="threat-row home-row--danger" href="competitors/seewo/">
-  <span class="threat-avatar threat-avatar--tone-5">希</span>
-  <span class="threat-body"><strong>希沃</strong><small>重要信号 · 硬件+AI备课/课堂 · 视源股份 · 2026-07-13 H1业绩预告+三次递表港交所（L1资本动态更新）</small></span>
   <span class="threat-level threat-level--high">高 ↑</span>
 </a>
 
@@ -165,7 +165,7 @@ hide:
 
 <a class="role-card role-card--teaching" href="actions/teaching-cards/">
   <strong>教研</strong>
-  <span>教研参考卡 · 15 份</span>
+  <span>教研参考卡 · 16 份</span>
 </a>
 
 <a class="role-card role-card--operation" href="actions/operation-cards/">
