@@ -8,7 +8,7 @@ hide:
 
 # 情报总览
 
-> 全站更新：2026-12-01 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-01，竞品 2026-11-30，市场 2026-07-26，AI 2026-12-01，政策 2026Q1Q2）
+> 全站更新：2026-12-02 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-02，竞品 2026-11-30，市场 2026-07-26，AI 2026-12-02，政策 2026Q1Q2）
 
 [:material-newspaper-variant-multiple: 查看今日情报概要](daily/latest.md){ .md-button .md-button--primary }
 
@@ -30,15 +30,15 @@ hide:
 <section class="home-panel latest-output" markdown>
 ## <span class="section-kicker section-kicker--new">NEW</span> 最新情报
 
-<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-01-行业日情报/">
+<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-02-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>2026-12-01-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
+  <span class="home-feed-body"><strong>2026-12-02-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-01-AI每日简报/">
+<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-02-AI每日简报/">
   <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>2026-12-01-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
+  <span class="home-feed-body"><strong>2026-12-02-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -80,21 +80,21 @@ hide:
   <span class="home-feed-arrow">→</span>
 </a>
 
+<a class="focus-item home-row--ai" href="ai-briefings/2026-12-02-AI每日简报/">
+  <span class="home-feed-tag home-feed-tag--ai">AI</span>
+  <span class="home-feed-body"><strong>亚马逊 Ergo：美国开源权重第一次正面叫板 Kimi</strong><small>来源：2026-12-02-AI每日简报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
+<a class="focus-item home-row--industry" href="industry/日情报/2026-12-02-行业日情报/">
+  <span class="home-feed-tag home-feed-tag--industry">行业</span>
+  <span class="home-feed-body"><strong>光明日报 + 中国教育报同日刊出素养框架权威解读：核心判断从&amp;quo...</strong><small>来源：2026-12-02-行业日情报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
 <a class="focus-item home-row--ai" href="ai-briefings/2026-12-01-AI每日简报/">
   <span class="home-feed-tag home-feed-tag--ai">AI</span>
   <span class="home-feed-body"><strong>「RSA 被攻破」的反转：Anthropic 交出的是一场关于格密码...</strong><small>来源：2026-12-01-AI每日简报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--industry" href="industry/日情报/2026-12-01-行业日情报/">
-  <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>教育部印发《中小学生人工智能素养框架（2026年版）》：四维度 12...</strong><small>来源：2026-12-01-行业日情报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--industry" href="industry/日情报/2026-11-30-行业日情报/">
-  <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>腾讯 WorkBuddy 八个月复盘：日活破 1000 万、每天消耗...</strong><small>来源：2026-11-30-行业日情报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
