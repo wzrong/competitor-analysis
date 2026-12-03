@@ -20,7 +20,7 @@ hide:
 
 [:material-target-account: __应对建议（L9）__<br><span class="home-metric-number">65</span> <span class="home-muted">份 · 五线输出</span><br><span class="home-muted">简报 14 · Battlecard 14 · 话术 15 · 教研 17 · 运营 5</span>](actions/index.md)
 
-[:material-file-document-check: __政策解读__<br><span class="home-metric-number">38</span> <span class="home-muted">份</span><br><span class="home-muted">最新：区域政策对比-2026Q1Q2</span>](policy/index.md)
+[:material-file-document-check: __政策解读__<br><span class="home-metric-number">39</span> <span class="home-muted">份</span><br><span class="home-muted">最新：区域政策对比-2026Q1Q2</span>](policy/index.md)
 
 </div>
 
@@ -68,9 +68,9 @@ hide:
 
 <div class="focus-list">
 
-<a class="focus-item home-row--policy" href="policy/解读/2026-11-30-江苏中学教辅评议结果与配套平台合规/">
+<a class="focus-item home-row--policy" href="policy/解读/2026-12-02-两办深入推进基础教育高质量发展意见/">
   <span class="home-feed-tag home-feed-tag--policy">政策</span>
-  <span class="home-feed-body"><strong>30-江苏中学教辅评议结果与配套平台合规</strong><small>来源：2026-11-30-江苏中学教辅评议结果与配套平台合规</small></span>
+  <span class="home-feed-body"><strong>02-两办深入推进基础教育高质量发展意见</strong><small>来源：2026-12-02-两办深入推进基础教育高质量发展意见</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -92,9 +92,9 @@ hide:
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--ai" href="ai-briefings/2026-12-01-AI每日简报/">
-  <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>「RSA 被攻破」的反转：Anthropic 交出的是一场关于格密码...</strong><small>来源：2026-12-01-AI每日简报</small></span>
+<a class="focus-item home-row--policy" href="policy/解读/2026-11-30-江苏中学教辅评议结果与配套平台合规/">
+  <span class="home-feed-tag home-feed-tag--policy">政策</span>
+  <span class="home-feed-body"><strong>30-江苏中学教辅评议结果与配套平台合规</strong><small>来源：2026-11-30-江苏中学教辅评议结果与配套平台合规</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
