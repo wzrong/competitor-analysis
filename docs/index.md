@@ -8,7 +8,7 @@ hide:
 
 # 情报总览
 
-> 全站更新：2026-12-02 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-02，竞品 2026-11-30，市场 2026-07-26，AI 2026-12-02，政策 2026Q1Q2）
+> 全站更新：2026-12-04 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-04，竞品 2026-11-30，市场 2026-07-26，AI 2026-12-04，政策 2026Q1Q2）
 
 [:material-newspaper-variant-multiple: 查看今日情报概要](daily/latest.md){ .md-button .md-button--primary }
 
@@ -30,15 +30,15 @@ hide:
 <section class="home-panel latest-output" markdown>
 ## <span class="section-kicker section-kicker--new">NEW</span> 最新情报
 
-<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-02-行业日情报/">
+<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-04-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>2026-12-02-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
+  <span class="home-feed-body"><strong>2026-12-04-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-02-AI每日简报/">
+<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-04-AI每日简报/">
   <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>2026-12-02-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
+  <span class="home-feed-body"><strong>2026-12-04-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -68,6 +68,18 @@ hide:
 
 <div class="focus-list">
 
+<a class="focus-item home-row--industry" href="industry/日情报/2026-12-04-行业日情报/">
+  <span class="home-feed-tag home-feed-tag--industry">行业</span>
+  <span class="home-feed-body"><strong>猿辅导月薪 3—5 万元招&quot;海外 To B 渠道拓展负责人...</strong><small>来源：2026-12-04-行业日情报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
+<a class="focus-item home-row--ai" href="ai-briefings/2026-12-04-AI每日简报/">
+  <span class="home-feed-tag home-feed-tag--ai">AI</span>
+  <span class="home-feed-body"><strong>MiniMax M4：在算力约束下，把前沿模型做成一门「省内存」的手...</strong><small>来源：2026-12-04-AI每日简报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
 <a class="focus-item home-row--policy" href="policy/解读/2026-12-02-两办深入推进基础教育高质量发展意见/">
   <span class="home-feed-tag home-feed-tag--policy">政策</span>
   <span class="home-feed-body"><strong>02-两办深入推进基础教育高质量发展意见</strong><small>来源：2026-12-02-两办深入推进基础教育高质量发展意见</small></span>
@@ -80,21 +92,9 @@ hide:
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--ai" href="ai-briefings/2026-12-02-AI每日简报/">
-  <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>亚马逊 Ergo：美国开源权重第一次正面叫板 Kimi</strong><small>来源：2026-12-02-AI每日简报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--industry" href="industry/日情报/2026-12-02-行业日情报/">
+<a class="focus-item home-row--industry" href="industry/日情报/2026-12-03-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>光明日报 + 中国教育报同日刊出素养框架权威解读：核心判断从&amp;quo...</strong><small>来源：2026-12-02-行业日情报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--policy" href="policy/解读/2026-11-30-江苏中学教辅评议结果与配套平台合规/">
-  <span class="home-feed-tag home-feed-tag--policy">政策</span>
-  <span class="home-feed-body"><strong>30-江苏中学教辅评议结果与配套平台合规</strong><small>来源：2026-11-30-江苏中学教辅评议结果与配套平台合规</small></span>
+  <span class="home-feed-body"><strong>中办、国办印发《关于深入推进基础教育高质量发展的意见》：5 方面 1...</strong><small>来源：2026-12-03-行业日情报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
