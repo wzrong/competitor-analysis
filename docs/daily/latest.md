@@ -38,7 +38,7 @@ tags:
 
 ## 完整信息入口
 
-- [当日行业日情报](https://comp.wzrong.me/industry/daily/2026-12-04-行业日情报/)
+- [当日行业日情报](https://comp.wzrong.me/industry/日情报/2026-12-04-行业日情报/)
 - [当日AI简报](https://comp.wzrong.me/ai-briefings/2026-12-04-AI每日简报/)
 - [政策时间轴](https://comp.wzrong.me/policy/)
 - [竞争监测历史](https://comp.wzrong.me/monitor/2026-11-30-竞品周情报/)
