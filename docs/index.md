@@ -8,7 +8,7 @@ hide:
 
 # 情报总览
 
-> 全站更新：2026-12-09 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-09，竞品 2026-12-07，市场 2026-07-26，AI 2026-12-09，政策 2026Q1Q2）
+> 全站更新：2026-12-10 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-10，竞品 2026-12-07，市场 2026-07-26，AI 2026-12-10，政策 2026Q1Q2）
 
 [:material-newspaper-variant-multiple: 查看今日情报概要](daily/latest.md){ .md-button .md-button--primary }
 
@@ -30,15 +30,15 @@ hide:
 <section class="home-panel latest-output" markdown>
 ## <span class="section-kicker section-kicker--new">NEW</span> 最新情报
 
-<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-09-行业日情报/">
+<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-10-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>2026-12-09-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
+  <span class="home-feed-body"><strong>2026-12-10-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-09-AI每日简报/">
+<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-10-AI每日简报/">
   <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>2026-12-09-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
+  <span class="home-feed-body"><strong>2026-12-10-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -68,9 +68,21 @@ hide:
 
 <div class="focus-list">
 
+<a class="focus-item home-row--industry" href="industry/日情报/2026-12-10-行业日情报/">
+  <span class="home-feed-tag home-feed-tag--industry">行业</span>
+  <span class="home-feed-body"><strong>掌握度模型与三大维度、九个评价方面</strong><small>来源：2026-12-10-行业日情报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
 <a class="focus-item home-row--policy" href="policy/解读/2026-12-09-山东小学生规范汉字书写习惯培养指南/">
   <span class="home-feed-tag home-feed-tag--policy">政策</span>
   <span class="home-feed-body"><strong>09-山东小学生规范汉字书写习惯培养指南</strong><small>来源：2026-12-09-山东小学生规范汉字书写习惯培养指南</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
+<a class="focus-item home-row--ai" href="ai-briefings/2026-12-10-AI每日简报/">
+  <span class="home-feed-tag home-feed-tag--ai">AI</span>
+  <span class="home-feed-body"><strong>Quanta：AI 部分攻克 Yang-Mills，数学家的「重构期...</strong><small>来源：2026-12-10-AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -83,18 +95,6 @@ hide:
 <a class="focus-item home-row--ai" href="ai-briefings/2026-12-09-AI每日简报/">
   <span class="home-feed-tag home-feed-tag--ai">AI</span>
   <span class="home-feed-body"><strong>OpenRouter 年度账本：3.13 千万亿 token，智能体...</strong><small>来源：2026-12-09-AI每日简报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--industry" href="industry/日情报/2026-12-09-行业日情报/">
-  <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>教育大运河与双核</strong><small>来源：2026-12-09-行业日情报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--industry" href="industry/日情报/2026-12-08-行业日情报/">
-  <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>AI 对各行业及学科专业毕业生就业的影响与微专业</strong><small>来源：2026-12-08-行业日情报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
