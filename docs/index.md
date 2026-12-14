@@ -8,7 +8,7 @@ hide:
 
 # 情报总览
 
-> 全站更新：2026-12-11 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-11，竞品 2026-12-07，市场 2026-07-26，AI 2026-12-11，政策 2026Q1Q2）
+> 全站更新：2026-12-14 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-14，竞品 2026-12-07，市场 2026-07-26，AI 2026-12-11，政策 2026Q1Q2）
 
 [:material-newspaper-variant-multiple: 查看今日情报概要](daily/latest.md){ .md-button .md-button--primary }
 
@@ -30,9 +30,9 @@ hide:
 <section class="home-panel latest-output" markdown>
 ## <span class="section-kicker section-kicker--new">NEW</span> 最新情报
 
-<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-11-行业日情报/">
+<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-14-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>2026-12-11-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
+  <span class="home-feed-body"><strong>2026-12-14-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -68,15 +68,15 @@ hide:
 
 <div class="focus-list">
 
-<a class="focus-item home-row--ai" href="ai-briefings/2026-12-11-AI每日简报/">
-  <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>Anthropic 风险报告双更新：自动 R&amp;D 风险从「低...</strong><small>来源：2026-12-11-AI每日简报</small></span>
+<a class="focus-item home-row--industry" href="industry/日情报/2026-12-14-行业日情报/">
+  <span class="home-feed-tag home-feed-tag--industry">行业</span>
+  <span class="home-feed-body"><strong>好未来九章老师 2.0 完整披露产品哲学：定位&quot;教师专属办...</strong><small>来源：2026-12-14-行业日情报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--industry" href="industry/日情报/2026-12-11-行业日情报/">
-  <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>中央经济工作会议（12-09~10）：AI 表述拆成&quot;发展...</strong><small>来源：2026-12-11-行业日情报</small></span>
+<a class="focus-item home-row--ai" href="ai-briefings/2026-12-11-AI每日简报/">
+  <span class="home-feed-tag home-feed-tag--ai">AI</span>
+  <span class="home-feed-body"><strong>Anthropic 风险报告双更新：自动 R&amp;D 风险从「低...</strong><small>来源：2026-12-11-AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -92,9 +92,9 @@ hide:
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--industry" href="industry/日情报/2026-12-10-行业日情报/">
-  <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>掌握度模型与三大维度、九个评价方面</strong><small>来源：2026-12-10-行业日情报</small></span>
+<a class="focus-item home-row--market" href="market/周报/2026-07-26-市场监测周报/">
+  <span class="home-feed-tag home-feed-tag--market">市场</span>
+  <span class="home-feed-body"><strong>黑龙江连续第 5 期零记录，且是全品类零记录</strong><small>来源：2026-07-26-市场监测周报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
