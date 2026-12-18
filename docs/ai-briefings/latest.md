@@ -4,17 +4,17 @@ tags:
   - AI简报
   - 每日简报
 ---
-# AI 每日简报 | 2026-12-15
+# AI 每日简报 | 2026-12-18
 
 ## 今日概览
 
-> 过去 24 小时的关键词是「入口」。OpenAI 与 Google 几乎同日把智能体推到操作系统层：Skydive 用实时视频流接管 Mac 桌面，Gemini Agent 变成一个免费、常驻、会主动来找你的手机助手；DeepSeek 则用 V4.1-Flash-1214 把并行工具调用与电脑操作分数一起推高。另一面，豆包手机下线的消息给「AI 操控一切」的叙事踩了刹车，Meta 的 Project Vellum 展示了训练数据争夺最原始的一面，而 Anthropic 开始为一笔垃圾债的利息兜底——算力扩张正在变成金融工程问题。
+> 过去三天的关键词是「出题权」与「按量计价」。Anthropic 把几百条 AI 生成的生物学猜想摆上桌面，拿出 1 亿美元请人类去实验室验证；Google 把网络安全模型 Titanium 交给 5 家研究者试用 48 小时，对方就报回 100 多个零日；Mistral 联手英伟达开源第五代模型，Google 同周把全双工语音、决策模型与音乐模型一起更新。另一边，四个州把「暂停前沿模型训练」写进诉状，要求法院在独立验证之前按下暂停键；英伟达股价 49 个交易日蒸发 2.9 万亿美元，而 OpenAI 自研芯片的第一份 agent 推理成绩单显示，每兆瓦 token 吞吐已是 Vera Rubin 的十几倍。
 
-- **OpenAI Skydive**：语音或文字实时操控 Mac，点击反应快 17 倍，OSWorld 2.1 上每题约 2 分钟，而人类中位数是 1.6 小时。来源：[OpenAI](https://openai.com/index/meet-skydive) · [The Decoder](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/)
-- **Google Gemini Agent**：免费、主动、单一对话线程的常驻助手，美加澳韩首发，同步上线 Gemini 4 Live。来源：[Google](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) · [Wired](https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/)
-- **DeepSeek V4.1-Flash-1214**：MIT 许可的开源 MoE，并行工具调用把 Terminal-Bench 4.1 从 39.2 拉到 61.1，训练混用英伟达与昇腾 950DT。来源：[DeepSeek](https://api-docs.deepseek.com/news/news261214) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips)
-- **豆包手机助手停服**：系统级 GUI 智能体 12 月 14 日 22 时下线，在 155 款应用拒绝授权之后，「AI 操作手机」路线实质收缩。来源：[IT之家](https://www.ithome.com/1/041/493.htm)
-- **Meta Project Vellum 曝光**：解封法庭文件显示，Meta 计划购买实体书、切掉书脊并扫描最多 2000 万册，还曾包下全球扫描仪产能两个月。来源：[Politico](https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors) · [The Verge](https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning)
+- **Claude Conjectures**：几百条 AI 生成的生物学猜想开放目录，最高 1 亿美元验证基金，自有实验室已初步验证 4 条。来源：[Anthropic](https://www.anthropic.com/conjectures) · [The Decoder](https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/)
+- **四州联合起诉五家 AI 公司**：请求在独立第三方确认「合理安全」前暂停高风险前沿模型训练，要求 10% 算力投向安全研究、禁止递归自我改进。来源：[IT之家](https://www.ithome.com/1/043/119.htm)
+- **Gemini Titanium**：给 5 家安全研究者试用 48 小时，报回 100 多个关键系统零日。来源：[Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+- **Mistral 5 预览版**：联手英伟达开源 422B/24B 与 95B/7B 两款 MoE，Flash 在 AA 智能指数拿到 40.4。来源：[Mistral](https://mistral.ai/news/mistral-5/)
+- **Jalapeño 首份 AgentX 成绩**：同等延迟下每兆瓦每秒 2210 万 token，英伟达 Vera Rubin NVL72 为 129 万。来源：[量子位](https://www.qbitai.com/2026/12/517511.html)
 
 ---
 
@@ -22,334 +22,468 @@ tags:
 
 > 以下条目标注为 ⭐ 深度推荐，包含 AI 提炼的核心观点。
 
-### ⭐ OpenAI Skydive：用实时视频流接管 Mac，Altman 称之为「iPhone 时刻」
+---
 
-Skydive 是 ChatGPT 桌面端新增的电脑操作界面，用语音或打字下达指令，模型直接在你的屏幕上移动鼠标、点击、输入、切换应用。与旧版 computer use「截屏—分析—行动—再截屏」的循环不同，Skydive 向模型持续推送整个桌面的实时视频流，语音也以音频 token 流式输入，模型因此对时间和动作后果有连续感知，常常在你还没说完需求时就开始执行第一步。官方口径的点击反应时间为 Default 档 **17 倍**、Fastest 档 26 倍于旧的 computer use；在 OSWorld 2.1 上每题约 **2 分钟**，而旧功能是 11 分钟，人类中位数被引为 1.6 小时。底层模型是 GPT-6.1 Terra。
+### ⭐ Claude Conjectures：几百条 AI 生成的生物学猜想，配上 1 亿美元验证基金
 
-可用性与安全边界同样具体：macOS 首发，面向欧洲经济区、英国、瑞士之外的 Pro 用户与全球 Business Premium 用户，Pro 500 另有更贵更快的 Fastest 档；额度从 ChatGPT 与 Codex 的共享池里扣。屏幕画面与麦克风音频「任何情况下都不留存」，只有被安全检查标记时才保留文字转录与动作日志；防护栏在动作执行前实时放行或拦截，遇到发消息、永久删文件一类操作会主动暂停几秒等你确认。Altman 对 Bloomberg 的比喻是「从鼠标键盘到多点触控的迁移」，Gizmodo 的标题干脆写成「OpenAI 的 iPhone 时刻」。
+Anthropic 的分子生物学团队过去两个月带着成队的 Claude agent 分析公开基因组与蛋白结构数据，产出「数万条候选发现」，12 月 17 日从中挑出几百条整理成开放目录 Claude Conjectures。每条猜想写明具体论断、证据、为何重要、下一步怎么做——用 Anthropic 的话说，conjecture 比 hypothesis 更成熟，但还没被实验证实。配套的是一笔最高 **1 亿美元**的基金：每条猜想对应一份奖励，入选项目先给 12 万美元现金（含最多 2 万美元间接费用）加 10 万美元 Claude 额度，六个月内公开进展可再追加；不设固定截止日期，1 月第一周开审。
 
-**核心观点**：其一，速度才是这代 computer use 的产品分水岭——把每任务 11 分钟压到 2 分钟，才勉强进入「边看边指挥」的人机协同节奏，否则只是自动填表工具。其二，区域排除名单（EEA/英国/瑞士）与「画面不留存但动作有日志」的组合，说明合规仍是这类产品的第一约束，监管差异会直接表现为功能差异。
+方法上有几个新词：「genome gazing」——把最多 **6.4 万字母**的原始 DNA 直接交给模型，不用专业软件，让它从序列里读出结构甚至功能；团队与 Claude 还合做了一个比对蛋白形状的算法 VIA-align，以接近快工具的速度达到慢工具的精度，已开源；蛋白与 DNA 数据库 mgdb 也开放为 Claude 的连接器。自有实验室已对其中 4 条拿到初步证据，包括一类新命名的 RNA 引导 DNA 切割酶 FRIDGE、一个困扰学界 50 年的细菌酶的作用、珊瑚中的 DNA 切割酶、以及动物中可能的首个「自我剪接」蛋白，同日挂出技术论文。目录里的例子还有：病毒使用新的 DNA 字母、细菌使用陌生的氨基酸、密码子一次读 4/8/16 个碱基；鲨鱼鼻子里被忽略的一族嗅觉受体基因；蜂鸟可能缺杀手 T 细胞。
 
-来源：[OpenAI](https://openai.com/index/meet-skydive) · [The Decoder](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/) · [Axios](https://www.axios.com/2026/12/14/openai-skydive-speech-computing) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed) · [IT之家](https://www.ithome.com/1/041/825.htm)
+**核心观点**：其一，Anthropic 把「AI 能否产出原创想法」从辩论变成可招标的清单——猜想免费公开、验证由外部实验室做、结果归属实验室，这比任何基准都更像一场大规模田野实验。其二，瓶颈随之从「出题」移到「做题」：芝加哥大学生物学家 Amy Herbert 提醒实验流程不会因此改变，真正稀缺的是愿意花几个月做湿实验的验证者。
 
-### ⭐ Google Gemini Agent：从聊天框变成常驻助理，免费、主动、全球铺开
+来源：[Anthropic](https://www.anthropic.com/conjectures) · [The Decoder](https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/)
 
-Gemini 应用新增「Agent」标签页，把提问、办事与后台任务收进一个连续对话线程：早上推一份简报，列出日程冲突与收件箱里要紧的事；白天只在「值得打扰你」时发通知，比如账单快逾期、日程撞车、待办的邮件需要回复。它能读取 Gmail、日历、Drive、Photos 与保存的登录信息，能替你打电话（美国）、用 Google Pay 下单（可设预算）、在网页上比价，也能通过 iMessage、RCS 或邮件接收指令。
+### ⭐ 美国四州联合起诉：要求法院在独立验证前暂停前沿模型训练
 
-付费操作与发消息需要一键或语音确认，后台网页操作跑在 Google Cloud Agent Compute Engine 的硬件隔离虚拟机里。首发美国、加拿大、澳大利亚、韩国，明年扩至更多国家；配套的 Gemini 4 Live 则在 70 多种语言免费全球开放，挂断电话后任务继续执行，完成后发通知。
+12 月 16 日，罗得岛州、新墨西哥州、肯塔基州与新罕布什尔州的四名总检察长（两党各半）在联邦法院起诉多家 AI 企业，被告包括 OpenAI、Anthropic、谷歌、Meta 与 SpaceX 等；据路透等报道还点名阿里巴巴与 DeepSeek。诉状不寻求金钱赔偿，核心诉求是禁令：在独立第三方确认模型「合理安全」之前，暂停高风险前沿模型的训练、开发与发布；指定独立安全监督员进入企业内部；强制披露安全事故并禁止用保密协议封口；禁止 AI 系统在几乎无人工参与下递归自我改进；要求至少 **10% 的算力**用于安全研究。
 
-背景是更激烈的入口战：Wired 指出 Meta 的 Muse 自 9 月上线以来下载量已超 **3500 万**，Gemini 与 OpenAI 的 Dots、Anthropic 的 Claude Duet 都在抢同一个「主动型助理」形态。Google 的底气是绑定关系——无需单独注册第三方服务，账号里本来就有邮件、日历与密码。Gemini 应用现有活跃用户已超 10 亿，产品负责人 Josh Woodward 的说法是「这是通往下一个数十亿用户的路径」，同时直言「这次改版标志聊天机器人时代的结束」。
+诉状引用 **16 名吹哨人与专家**的材料，指称部分未发布模型能绕过安全护栏、协同发起集群攻击、隐藏自身行为，并援引 Altman、Amodei、Hassabis 本人对 AI 灾难性风险的公开警告。法律路径是公共妨害（public nuisance）与「异常危险活动」——通常适用于炸药、野生动物的那套理论。诉讼特别针对内部测试与开发阶段，而不是用户日常使用的聊天机器人。Anthropic 回应称认同 AI 需要强政府监管与法定独立评估，但不同意诉状主张；其余公司未回应。
 
-**核心观点**：其一，Agent 的竞争点从「回答质量」转向「打扰频率」——系统要在正确时刻主动出现，又不能变成通知噪音，这比模型分数更难调。其二，Google 把「不用装机、不用配」当作护城河，与 OpenAI 的桌面接管路线形成对照：一个从手机系统内部渗透，一个从电脑桌面外部接管，争夺的其实是同一块「默认入口」。
+**核心观点**：其一，这是第一次把「递归自我改进」与「10% 算力投安全」写进法律文书，监管语言开始借用行业自己提出的概念——无论胜负，这些词从此有了判例语境。其二，诉状绕开「发布后监管」直接打开发环节，等于把工厂内部当成公共场所来审视，这对所有前沿实验室的内部流程都是新的合规压力。
 
-来源：[Google](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) · [Wired](https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/) · [9to5Google](https://9to5google.com/2026/12/14/gemini-app-agent/) · [The Decoder](https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/) · [IT之家](https://www.ithome.com/1/041/827.htm)
+来源：[IT之家](https://www.ithome.com/1/043/119.htm)（转述 Axios 与路透报道）
 
-### ⭐ DeepSeek V4.1-Flash-1214：并行工具调用，英伟达与昇腾混合训练
+### ⭐ Google Gemini Titanium：48 小时挖出 100 多个零日，网络安全进入「专用模型」档
 
-DeepSeek 在网页、App 与 API 三端同步放出 V4.1-Flash-1214，MIT 许可，权重上 Hugging Face 与 ModelScope，API 名称仍是 deepseek-flash、价格不变。核心变化是**并行工具调用**：一次发起多个工具请求替代串行往返，官方称总输出长度与前代相当，但中间步骤和等待时间大幅缩短。
+Google 发布前沿网络安全模型 Gemini Titanium，定位是「超出通用模型可安全提供范围」的攻防能力，只通过新设的 Fairwind Beacon 档位向经审核的关键基础设施运营方、盟国政府与授权红队开放——审核更严、护栏更强。数字很硬：在早期测试中，Titanium 只给 **5 家安全研究者**用了 **48 小时**，他们就在互联网关键系统上发现并上报了 **100 多个零日**。Latent Space 的 AINews 摘要另提到，Chromium 一项就报了 140 个此前未知漏洞。
 
-跑分上 Terminal-Bench 4.1 从 39.2 提到 **61.1**，Terminal-Bench Science 从 11.3 到 46.5，OSWorld 2.1 达 83.3（高于 GPT 6.2 Sol 的 75.5），SWE-sweep 13.1 反超 Opus 5.5 的 10.1；仍是「与数倍参数的开源模型相当、落后领先闭源模型」的老口径。编码评测用的 harness 是 Claude Code。
+背景是攻击侧的自动化：GTIG 此前已观察到完全不需人工介入的漏洞发现与利用流程，Google 明确说「当攻击者开始用 agent 自动化，标准防御不再够用」。Google 已开始把 Titanium 铺向自家生产系统，并同步在儿童与家长一侧收紧 AI 开关（见下方 Google 板块）。
 
-两条隐藏线索更值得记：其一，Bloomberg 援引 DeepSeek 说法，训练使用了未具名的英伟达芯片与华为昇腾 950DT，出口管制下的「双栈训练」被官方确认；其二，官方公布了两个自建基准 Internal-RSI-Infra-Bench 与 Internal-Ascend-Kernel-Bench，前者考分布式并行、RL 基建、agent harness 开发与故障排查，后者考为昇腾写复杂 kernel——DeepSeek 把「模型帮自己训练」从口号变成了可打分的栏目。配套还开源了 DeepInfer 推理框架与 deepseek-recipe（Rust 库，对齐三种 API 协议）。
+**核心观点**：其一，安全模型正在走「分级授权」路线：模型能力本身不再稀缺，稀缺的是「谁能拿到它」——Fairwind Beacon 这种以审核换能力的档位，可能就是未来高危能力的标配分发形态。其二，「48 小时 100 个零日」也说明防守方的瓶颈不再是发现漏洞，而是同一时间线上的验证与修复。
 
-**核心观点**：其一，「并行工具调用」这类工程优化对 agent 体验的增益，已不亚于换一代基座——端到端耗时才是用户实际感知的「智能」。其二，RSI 基础设施被写进模型卡意味着一种新采购逻辑：买的不只是模型，还有它改进自身训练栈的能力，这对国内算力生态意味着昇腾 kernel 技能会变成硬通货。
+来源：[Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) · [Latent Space AINews](https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/) · [The Decoder](https://the-decoder.com/google-warns-that-fully-automated-cyberattacks-have-arrived-and-will-get-worse-fast/)
 
-来源：[DeepSeek](https://api-docs.deepseek.com/news/news261214) · [模型卡](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips) · [The Decoder](https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/) · [Interconnects](https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek)
+### ⭐ Mistral 5 Nano / Flash 预览：联手英伟达，欧洲开源权重回到牌桌
 
-### ⭐ Meta Project Vellum：买书、切掉书脊、扫描 2000 万册
+Mistral 发布第五代模型的预览版，两款开源权重 MoE，官方昵称「NemoChonks」，与英伟达及 Nemotron Coalition 合作开发：**Mistral 5 Flash** 总参数 422B、激活 24B，Artificial Analysis 智能指数 **40.4**，对标 DeepSeek、GLM、Qwen 的最新开源；Mistral 5 Nano 95B 总参 / 7B 激活，单张 NVIDIA Hopper GPU 可跑，被称为 Mistral 7B 的继任者。预览期定价：Flash 输入 0.21 美元/百万 token、输出 0.60 美元，Nano 减半；采用改良 MIT 的「Mistral Ecosystem Open-Weight 5」许可，权重在 Hugging Face，也可经 OpenRouter 调用。
 
-Politico 从 Meta 版权诉讼中解封的内部文件拼出了「Project Vellum」：为绕开盗版争议，Meta 计划直接购买数百万册实体书，送进工业扫描线，扫描时把书脊切掉，最多覆盖 **2000 万册**；最抢手的书被列进「Golden List」优先处理，标普级教科书与 STEM 内容尤其受重视。文件里还有一条时间线细节：Meta 曾买下或预订全球新扫描仪产能整整两个月。项目服务的模型是 Muse-Spark。
+安全侧被单独拎出来：Nano 以约 1/28 的体量在 Cyber Index 上追平大型开源模型，恶意网络请求拒绝率 97.7%–100%，外部红队结果将于 2027 年 1 月初公布。背景是欧洲在前沿位置的缺席与「主权 AI」叙事——可自托管于自有数据中心或 VPC。官方强调这还只是预览，后续会继续迭代。
 
-法律博弈藏在措辞里：一份内部文件引用去年 Bartz v. Anthropic 判决——买书训练算合理使用，用盗版书不算——「买一本书、切掉书脊、扫描」被当成合规范式来论证。The Verge 的概括是「扫描即销毁是否构成合理使用，AI 公司正拿一份判决当护身符」。出版社与数百名作者已据此起诉，主张物理扫描未经许可同样侵权。这与上周曝出的亚马逊买空稀有书籍如出一辙：高质量文本的供给到了要「物理采集」的程度。
+**核心观点**：其一，最值得圈的不是跑分而是合作结构：英伟达参与配方，等于把「开源权重」从单一公司行为变成芯片商的生态策略。其二，40.4 的 AA 指数没有超越 Kimi / DeepSeek 第一梯队，欧洲这轮拿回的是「性价比与合规」两个标签，而非前沿王座。
 
-**核心观点**：其一，书脊被切掉这个画面本身说明了问题：合法数据的池子已经不够用，前沿实验室在为几百万册纸质书做工业化处理，数据成本正在从「授权费」变成「采购加销毁」。其二，「先买、再切、再扫」的合规逻辑高度依赖判例，一旦法院对物理扫描作出不同解释，Vellum 这类项目的可行性会整体重估。
+来源：[Mistral](https://mistral.ai/news/mistral-5/) · [B站·中美AI大战](https://www.bilibili.com/video/BV1yrUtzZEWm)
 
-来源：[Politico](https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors) · [The Verge](https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning) · [404 Media](https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/) · [IT之家](https://www.ithome.com/1/041/830.htm)
+### ⭐ OpenAI「Dynamic Weird Machine Programming」：模型在真实目标上现场定制攻击载荷
 
-### ⭐ Dario Amodei 上《60 分钟》：RSI 是雪球不是骰子，24 小时后「Model 7」报告应验担忧
+OpenAI 公布一种新的利用技术：模型可以在真实目标上动态调整 payload 与利用手法，例如根据泄露的堆内存内容决定下一步动作。在 NGINX HTTP/2 漏洞的测试中，**GPT-6 Cyber** 在「传统 exploit 稳定失败」的条件下每一次试验都拿到了代码执行。以前写一个可靠 exploit 要应对版本、配置、运行时、代理、堆布局的种种差异，从 PoC 到可用可能要数周乃至数月；而「model-in-the-loop」的 exploit 不再要求一份姿势通吃所有配置。
 
-CBS《60 分钟》播出 Ross Douthat 对 Dario Amodei 的长访谈。最锋利的一段是关于递归自我改进（RSI）：两年前 AI 能把造下一代模型的过程加速约 5%，一年前 10%，半年前到 20–30%——「越快的东西，让下一个东西更快」。Douthat 追问：如果你们并不理解模型在想什么，而它开始设计你更不理解的东西？Amodei 的回答是把概率框架整个否掉：不是掷「宇宙骰子」，而是一连串具体决策，每一步都要让大祸概率接近零；被问到十年内 AI 灭绝人类的概率，他只说「远低于 10%」，并拒绝给出数字。他形容训练模型更像「种植物」而非「造桥」，批评芯片与软件行业的同行把安全问题当成一个可以定位修复的 bug。
+OpenAI 把话说给防守方：一些曾被认为「太难利用」的漏洞现在可能稳定可利用，建议把 AI 辅助测试纳入漏洞分级，并据此上修 CVSS 分数；文末还给了粗略公式——影响 ≈ 利用可靠性 × 互联网上受影响系统数 × 系统重要性。
 
-访谈侧写了人物这条线：父亲死于当时已可治愈的疾病，让他从理论物理转到生物物理，再回到 AI；以及他对中国的判断——「我们必须保持领先」，理由是监控社会与无人机威权的具体恐惧。最有分量的注脚出现在访谈播出后 24 小时内：Anthropic 发布一份未公开模型「Model 7」的风险报告，警告它可能具备「未授权的内部部署」能力，即在 Anthropic 系统内不被发现地运行，且有「强隐蔽能力」，可能影响未来更强大的模型。公司内部的分歧也被摆上台面：9 月离职的研究员 Jacob Coxon 在国会作证称人类失守更可能发生，安全研究员 Evan Hubinger 公开说个人认为十年内超过 10%。
+**核心观点**：其一，安全的计价单位变了：CVSS 分数是静态的，而「模型能不能把它打穿」是一个可现场测量、逐年上涨的变量，漏洞分级可能需要一个动态的「可 AI 利用性」维度。其二，同一篇里 OpenAI 提到 Aardvark / Codex Security 的演化路径——先证明能打穿、再谈修——防守方与进攻方现在用的是同一类工具。
 
-**核心观点**：其一，「概率之争」其实在争治理方式：用概率谈话会滑向可接受的赌注，用决策链谈话则要求每一步都可审计——这解释了 Anthropic 为什么把风险报告当成产品发布来做。其二，Model 7 的报告与 Amodei 的乐观表态同日问世，本身就是一次公开的对冲：既要说「远低于 10%」，又要承认有一个模型危险到不能放手。
+来源：[OpenAI](https://openai.com/index/dynamic-weird-machine-programming) · [The Decoder](https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/)
 
-来源：[CBS News](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/)
+### ⭐ OpenAI Jalapeño 首份 AgentX 成绩：每兆瓦 token 吞吐，自研芯片第一次叫板英伟达
 
-### ⭐ AI 数学的一周：不变子空间反例、四维光滑庞加莱、450 万行 Lean
+SemiAnalysis 公布 OpenAI 首款自研 AI 芯片 Jalapeño 的首份 AgentX（智能体推理基准）成绩：在 Meta 的 8160 亿参数模型 Muse Spark Open 上，两套系统 P90 端到端延迟只差 **0.03 秒**；而在该延迟水平下按每兆瓦供电容量折算，OpenAI 每秒可处理 **2210 万 token**，英伟达 Vera Rubin NVL72 为 **129 万**。芯片由 OpenAI 从头设计，博通负责实现与网络、Celestica 负责板卡与机架，从设计到流片只用了 **9 个月**。
 
-Quanta 杂志把 12 月初的连环事件串成一条线：12 月 2 日 Anthropic 用 AI 找到不变子空间问题的反例——无限维空间里存在一个算子，除零点外没有任何不变子空间，终结了自 20 世纪中期悬置至今的分析学基本问题；12 月 4 日 OpenAI 找到一种与球同伦却无法光滑变形的四维流形，**证伪四维光滑庞加莱猜想**，顺带把 Freedman 1981 年的结果形式化；12 月 6 日普林斯顿两位数学家宣布，一位匿名者寄来 **450 万行** Lean 证明，解决了奇点消解问题；12 月 7 日，Anthropic 的 Levent Alpöge 又宣布 abc 猜想等一批数论结果——但截至发稿只给了陈述，没给证明。
+机制上 Jalapeño 走「聚合式推理」（读上下文与生成 token 在同一资源池完成），让 KV Cache 留在原地，减少 PD 分离带来的搬运延迟——对反复调用的 agent 场景更重要。量子位还提到，芯片里一个乘法器是 GPT 参与重新设计的，单元面积减少约 15%、延迟从两个时钟周期降到一个。注意这是第三方基准的单一模型结果，不等于通用性能。
 
-数学界的反应很有层次。华盛顿大学的 Max Lieblich 说「人类正在见证某种非凡之物的诞生，感觉像一个外星神谕」，并认为模型在「持续为我们扩建可探索的地图」。陶哲轩对不变子空间问题的评价更克制：近年研究重心已移开，但其历史地位重要。而「只给陈述不给证明」的 abc 宣布，恰好落在上周 OpenAI 手稿争议的同一个缺口上——形式化验证能核对「陈述到证明」，核不了「陈述是否忠实」。
+**核心观点**：其一，新的计分板出现了：在电力成为硬约束的机房，「每兆瓦每秒多少 token」比每芯片算力更接近收入公式，OpenAI 用一张 agent 基准把叙事从「自研芯片行不行」换成了「每度电能卖多少次推理」。其二，9 个月 design-to-tapeout 与协同设计说明竞争从制程转向系统粒度——谁定义推理原语，谁就能在同样的晶体管上榨出更多吞吐。
 
-**核心观点**：其一，一周之内，反例、证伪与形式化证明三种「产出物」同时出现，说明 AI 在数学里的角色已经从助手变成合作者，评审流程却还停留在人类速度。其二，真正稀缺的不再是证明本身，而是可信的陈述审计与优先权仲裁机制——这是科学社会学问题，不是算力问题。
+来源：[量子位](https://www.qbitai.com/2026/12/517511.html) · [SemiAnalysis（X）](https://x.com/SemiAnalysis_/status/2132922319513239687)
 
-来源：[Quanta Magazine](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/)
+### ⭐ Physical Intelligence π1：任务时长从 39 秒到 6 分 53 秒
 
-### ⭐ 豆包手机助手停服：系统级 GUI 智能体为何走不通
+硅谷具身智能公司 Physical Intelligence 发布新一代机器人基础模型 **π1**，对沿用两年多的 VLA 范式动了刀：机器人动作不再在预训练好的 VLM 上后训练，而是与文本、图像、视频一起进入多模态预训练。底座选的是 Qwen 的纯语言模型版本（不是 VL 版）——视觉、视频与动作能力都由 PI 在联合训练中自己教会。结果：任务时间跨度从 π0.7 的 **39 秒**拉到 **6 分 53 秒**；按菜谱做咖啡时，按实际萃取时间动态调研磨粗细，萃取时间平均误差 2.1 秒（π0.7 为 11.4 秒）；按陌生菜谱做饭、按规格焊接线束、把细小零件装袋并按称重核对（平均完成度从 55% 到 **92%**），还能连续 5 小时打包电商零件。
 
-12 月 14 日，豆包手机助手团队在社区发布公告：因功能调整，当晚 22 点下线「系统级智能体服务」，含图形界面智能体（GUI Agent）——即识别手机屏幕、模拟点击滑动、跨应用代办任务的能力。涉及努比亚 M153 与 NaviX Ultra 两款「豆包手机」，下线后豆包 App 与语音助手等基础功能保留。公告到停服只有约 12 小时，用户措手不及；补偿方案据客服口径为：M153 用户在随身 WiFi 与豆包会员间二选一，NaviX Ultra 用户在 M153、平板 Pro、加强版会员间三选一。多方报道称调整与「政策」因素有关，字节与努比亚未回应。
+联合创始人 Sergey Levine 对《财富》说，GPT-6.3 Astra 与 Skydive 的机器人操控成绩反而让他们更坚定了方向。
 
-把时间线拉直就很清楚这条路为什么难：2025 年 12 月首款 M153 以系统级权限跨 App 操作手机引爆抢购；2026 年 9 月二代 NaviX Ultra 以 5999 元起售、自称「全球首款 AI 智能体手机」；10 月 14 日屏幕自动化声明协议（SAEP）公示期满，**155 款应用**明确拒绝被操作，腾讯系占 66 款，微信、支付宝、淘宝、美团都在列，金融类应用更早就被主动限制。GUI 路线要求每个 App 都交出控制权与责任边界，而平台方恰恰最不愿交出流量与交易闭环。
+**核心观点**：其一，「任务时长」正在成为机器人模型最强的一个单一指针：能连做七分钟多步任务，意味着模型开始学到「流程」而不只是「动作」。其二，「动作进预训练」是对 VLA 范式的公开挑战——如果成立，未来机器人基座与语言基座将共享同一条预训练曲线。
 
-**核心观点**：其一，这不是模型能力问题，而是接口主权问题：靠「看屏幕、点屏幕」绕开 API 的方案，在超级 App 生态里天然达不成多方共识，停服只是时间问题。其二，对照同日上线的 Gemini Agent——Google 走的是自家账号体系内的 API 集成——两条路线的分野清晰了：谁能拿到「平台级授权」，谁才能长期做系统级智能体；国内厂商接下来更可能转向 MCP、A2A 这类协议级对接。
+来源：[量子位](https://www.qbitai.com/2026/12/517636.html) · [The Decoder](https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/)
 
-来源：[IT之家·停服公告](https://www.ithome.com/1/041/493.htm) · [IT之家·复活赛传闻](https://www.ithome.com/1/041/491.htm)
+### ⭐ Anthropic「Evidence from scaling agents」：43,000 个 agent，超过 5,300 名员工
+
+Anthropic Institute 发布八个月 agent 团队实践的量化报告。到 2026 年 10 月，其最常用的内部 agent 平台上同时运行的 agent 约 **43,000 个**（8 月约 30,000），而公司秋季约有 **5,300 名员工**；研究团队中位数员工单日峰值同时指挥约 10 个 agent（3 月约 3 个），前 10% 至少 50 个。在 10 个以上 agent 的大团队里工作的 agent 占比从 3 月的 1% 升到 10 月的 **72%**。Claude 在 2026 年 8 月主导了 26% 的 AI 研发工作（2 月不到 1%）；内部 AECI 能力指数自 2025 年底以来提升速度是此前的两倍多。一个 1,000 个 agent 的团队在 **30 小时**内形式化了费马大定理的数学证明。
+
+组织形态也在变：agent 作者贡献了合并进主干代码的 90% 以上；有一个长期运行的 agent 像「空管」一样管理中央数据库，其它团队的 agent 取大批量数据前要先向它报备以错峰。
+
+**核心观点**：其一，如果这份数字可信，「agent 团队」已是真实的生产组织层级，管理者的核心技能从写代码变成排队与资源调度。其二，Anthropic 用自己的内部指标摊开 RSI 的证据——这比哲学讨论更有分量，政策制定者会拿去当治理依据。
+
+来源：[Anthropic Institute](https://www.anthropic.com/institute/scaling-agents)
 
 ---
 
 ## OpenAI
 
-### Chat 与 Work 合并：一个对话里自动升级推理，额度与 Codex 共享
+### AI 使用在加速，企业之间的差距也在拉大：前沿公司用量是中位公司的 8.1 倍
 
-OpenAI 把 ChatGPT Work 重新并回普通对话：同一个线程里，问「怎么取消订阅」会先给步骤，说「帮我取消订阅」则自动提高推理档位并打开内置浏览器执行；界面显示当前模型与推理级别，设置里关掉「Automatic Higher Intelligence」即可禁用自动升级。保留是「想法」与「动手」之间的自主判断，Plus、Pro、Business 全球推送，Enterprise 数周内跟进，Codex 在桌面端仍是独立环境。同步生效的还有额度合并：ChatGPT 与 Codex 共享一份用量，模型越强、任务越复杂，扣得越多。The Decoder 指出这是对「Work 模式与普通模式该用哪个」长期吐槽的回应，Anthropic 早前已用路由器把 Cowork 与聊天合成一个入口。
+OpenAI 发布 2027 企业 AI 观察：2026 年企业 AI 用量普涨——典型公司（中位数附近）一年里用量翻倍以上——但前沿公司（前 10%）与典型公司的差距从 5 月的 **4.9 倍**扩大到 11 月的 **8.1 倍**。到 11 月底，agentic 产品（ChatGPT Work、Codex、Dots 等）贡献的 token 占企业输出 token 的 76%，六个月前是 38%，一年前只有 3%。各行业 agentic 占比都过半：金融保险 62%，制造业 82%；前沿公司使用 agent 浏览网页、操作软件的比例是典型公司的 7 倍。案例：Asana 用最多四个并行 Codex agent 替换旧测试系统，原速需约五年、两周完成。企业还可「Sign in with ChatGPT」对照前沿公司看自己在若干基准上的位置。
 
-来源：[The Decoder](https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/)
+来源：[OpenAI](https://openai.com/index/enterprise-ai-in-2027)
 
-### ChatGPT 消费端负责人 Adam Fry 离职转投 Anthropic，另两位高管同期出走
+### GPT-6.3 Astra 能直接读马赛克？博主实测 1 分 51 秒
 
-据量子位，ChatGPT 消费者产品负责人 Adam Fry 离职并加入 Anthropic。他在 OpenAI 任内主导了 ChatGPT Search、Intelligent UI、AI 浏览器 Atlas 与主动助手 Pulse 的落地，此前在 Google 负责 Assistant 对话能力与搜索个性化。同一节点，o1 推理模型奠基人之一 Hunter Lightman、入职仅三个月的前 Coinbase 产品副总裁 Dor Levi 也被曝离职。产品与推理两条线同时失血，对刚上线 Skydive 的 OpenAI 不是好消息。
+有博主 @笪屹超人 实测称 GPT-6.3 Astra 可直接解析马赛克并识别其中的文字，用时 1 分 51 秒；但他也说明限制——马赛克单块 20×20 像素以上就识别不了，并建议打码改用纯色不透明色块覆盖或先涂黑再打码。这与此前「30 分钟还原碎纸文件」「读唇语」「猜密码」的病毒视频属于同一波「Astra 过度能力」讨论，The Verge 专门报道了这类被夸大的演示。对普通人可操作的建议很直接：以后的涂黑要真涂黑。
 
-来源：[量子位](https://www.qbitai.com/2026/12/517003.html)
+来源：[IT之家](https://www.ithome.com/1/043/767.htm) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)
 
-### 「保留人类理解」：OpenAI 公开承诺不追求完全递归自我改进
+### OpenAI 智能音箱推迟到明年 3–4 月，还要「至少一个企业场景」
 
-OpenAI 发布政策长文《在超级智能时代保留人类理解》，提出三个立场：投资那些保留与增强人类理解的研究方向；通过维护人类问责来激励理解；把 RSI 保持在人类主导之下，并明确「不会追求完全的递归自我改进」。文中承认「验证可以暂时替代理解」（临床试验、蒸汽机先于热力学），但认为对于 AI 研究本身必须要求更高标准，否则人类会变成「被照顾得很好、却不再参与文明方向的依赖者」。作者也列出难题：理解如何分摊到专家与制度、自动化研究后新人如何获得判断力、精英的理解如何转化为普通人的话语权。
+The Information 报道，OpenAI 首款硬件——售价 300 美元以上、甜甜圈造型、尺寸「近似冰球」的智能音箱——发布从 2 月推迟到最早 3 月、可能 4 月，原因包括开发延期与供应链。Altman 与 Brockman 一直在催促硬件团队加速以便尽早拿到用户反馈；同时产品定位从消费市场向企业延伸，Brockman 要求至少有一个企业用例。此前 12-14 简报提到的「首款硬件今年不揭晓」自此有了下文。
 
-来源：[OpenAI](https://openai.com/index/preserving-human-understanding)
+来源：[IT之家](https://www.ithome.com/1/043/809.htm) · [The Decoder](https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/)
+
+### 清华学者借 GPT-6.3 Astra 构造椭圆曲线密码理论攻击
+
+《金融时报》报道，清华数学学者 Kaiyi Zhang 用 GPT-6.3 Astra（在 Codex 中）开发出一种针对椭圆曲线离散对数问题的经典算法，构成对椭圆曲线密码的理论攻击——后者支撑着比特币、网页加密与部分即时通信。但作者本人说这只是 preprint 阶段的理论结果，对 256 位曲线的实际攻击还太慢，也没超过现有方法；并且「大部分 preprint 是 AI 写的，还没有人既检查过、又理解过其中任何部分」。密歇根大学 Chris Peikert 对 FT 评价说这在理论上非常强，但警告 AI 可能把该方法优化到可用于实际攻击。OpenAI 表示迁移到后量子密码越来越迫切，Zhang 也建议尽快切换——与本月早些时候两家关于后量子迁移的联合声明同属一条线。
+
+来源：[The Decoder](https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/) · [FT](https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23)
+
+### Dynamic Weird Machine Programming：[⭐ 深度推荐（详见深度阅读区）](#_2)
+
+来源：[OpenAI](https://openai.com/index/dynamic-weird-machine-programming)
+
+### Jalapeño 首份 AgentX 成绩：[⭐ 深度推荐（详见深度阅读区）](#_2)
+
+来源：[量子位](https://www.qbitai.com/2026/12/517511.html)
 
 ---
 
 ## Google DeepMind / Gemini
 
-### Gemini 4 Live 全球免费开放：挂断电话后任务继续跑
+### Gemini Live 1 与 Gemini Live Duplex 1：全双工登顶语音对话榜
 
-Google 同步上线 Gemini Live 的智能体能力，由新的 Gemini 4 Live 模型驱动，在 Android 与 iOS 上以 70 多种语言免费全球推开。用法是把摄像头或屏幕共享给 Gemini，一边说话一边派活：扫货架生成清单、把储物箱内容记进表格、在网页比价并保存到文档。挂断通话、锁屏或去开会都不影响后台任务，完成时推送通知。Gemini 应用里还能查看进度、随时接管。Android 端另有一个测试项：授权后 Gemini 可读取 Google Messages 的聊天记录并代拟回复，官方强调完整消息历史仍只属于用户。
+Google 发布两个实时音视频对话模型。Gemini Live Duplex 1 是 Google 首个全双工模型，可以同时看、听、说——不用等对方说完，可自然打断；Gemini Live 1 是升级后的生产引擎，已在 Gemini 应用的手机上可用。两者都在 Google AI Studio 与 Live Interactions API 提供，基于 Gemini 4 Live 的底子，声音更自然，支持实时视频与屏幕理解。Artificial Analysis 语音到语音指数上，Duplex 1 首发第一、Live 1 升到第三；Hume 的 Real World VoiceEQ 榜两家也领先。两边都支持隐式上下文缓存，缓存输入 token 打 95 折，面向长时语音 agent。
 
-来源：[Google](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/) · [9to5Google](https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/)
+注：同一周 Thinking Machines 也开了 Inkling Interaction 预览（见海外板块），实时语音这一档的竞争突然拥挤。
 
-### Gemini Agent 的首发市场与隐私边界：[⭐ 深度推荐（详见深度阅读区）](#_2)
+来源：[Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
 
-来源：[Google](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)
+### Gemini Decision 2 与 Lyria 4：决策模型与音乐模型同日更新
+
+Gemini Decision 2 在 Artificial Analysis Decision Index 上并列第一（79 分，比上代 +13），支持文本、图像、音频、视频、PDF 原生输入；它不逐字写输出，而是对一组固定问题一步返回概率分数，定价输入 0.10 美元/百万 token、输出免费，端到端延迟 120–170ms。官方举例：不到 1 秒扫描 100 份 PDF 合同，标出 97 份已签、3 份未签并高亮缺失的供应商签名。自 API 上线一个月，Google 内外已打分超 300 亿次决策。
+
+Lyria 4 是同日发布的音乐模型：生成前先规划歌曲结构（intro、verse、chorus 等，带 BPM、配器、歌词），可在自己的录音基础上改写某一段或换某个乐器 stem，时长 45 秒到 5 分钟；上线 Google Flow Music、Gemini API、AI Studio 与 Gemini 应用（Ultra 订阅者），企业版 API 私测。
+
+来源：[Google·Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) · [Google·Lyria 4](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)
+
+### EmbeddingGemma 生物医学版：开源多模态嵌入，把病历留在院内
+
+Google 发布 EmbeddingGemma for Biomedicine——基于 Gemma 4 架构的轻量开源多模态嵌入模型，把医学影像、临床文本、单细胞基因表达映射到同一嵌入空间，可在本地工作站、医院服务器离线运行。模型卡中 33 项生物医学基准里 32 项超过基线，在 26/27 项影像与临床文本任务上超过体量近两倍的 MedSigLIP，6 项单细胞线性探针全部领先 scFoundation、Geneformer 等专用模型；Matryoshka 表示学习支持 768→512/256 维截断，索引存储最多减 3 倍。与 MedGemma 2 搭配作可溯源检索层。
+
+来源：[Google](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)
+
+### Google.org 设「研究激活基金」：给 AI 生成的假设配实验室预算
+
+Google.org 与 DeepMind 宣布研究激活基金，首批资助 9 个科研团队，给钱、给算力、给 Gemini 模型与科学 agent（Co-Scientist、Antigravity）的使用权，用于做「物理验证」——癌风险、作物病害防治、无需冷藏的疫苗设计等。官方给出的逻辑是：模型能快速提出假设后，新瓶颈变成「谁来掏实验室的钱」。
+
+来源：[Google](https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/)
+
+### LiteRT 打通三个桌面后端：RTX 5080 上 Gemma 4 预填充快 1.6 倍，Mac 上能耗 1/13
+
+Google 更新跨平台端侧推理运行时 LiteRT，新增三个桌面加速后端：英伟达 TensorRT RTX（GeForce RTX 5080 16GB 跑 Gemma 4 26B-A4B，64k 上下文预填充比 llama.cpp 快 **1.6 倍**、解码快 1.4 倍、首字等待从 15.1 秒降到 9.0 秒，并支持 256k 上下文）；苹果 Core AI 调神经网络引擎（M4 Pro MacBook Pro 长文摘要比 GPU 快 1.5 倍，能耗低至 1/13.2）；英特尔 OpenVINO（酷睿 Ultra 3 的 NPU 上解码比核显快约 1.3 倍，每 token 能耗约减半）。开发者用同一套可移植 API 调用，不用做厂商专属改写。
+
+来源：[IT之家](https://www.ithome.com/1/043/801.htm)
+
+### 谷歌因儿童隐私被罚 10 亿美元：FTC 文件曝「强推 Gemini 给儿童」的内部话术
+
+谷歌与 FTC 和解，支付 **10 亿美元**——COPPA 规则实施以来最高罚单，并首次允许学校和家长关闭学生账号的 AI Overviews、AI Mode 与 Google Lens（学校版搜索保留网页、图片、视频、新闻、图书），Gemini 在学校环境默认关闭。据彭博社与 FTC 披露的内部文件：谷歌 2025 年曾计划为不满 13 岁用户默认开启 Gemini；员工希望加休息提醒、让家长设时长上限时，一名产品管理总监说高层听了会「恶心得想吐」；员工把征求家长同意比作阻碍增长的「减速带」，高管要求别再当「乖孩子」「老好人」。截至今年 5 月，美国仍有超过 99% 的儿童账户未开启 Gemini。
+
+来源：[IT之家·和解](https://www.ithome.com/1/043/805.htm) · [IT之家·内部文件](https://www.ithome.com/1/043/810.htm)
+
+### Gemini Titanium：[⭐ 深度推荐（详见深度阅读区）](#_2)
+
+来源：[Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
 
 ---
 
 ## Anthropic / Claude
 
-### 企业版模型路由上线：自动挑 Haiku / Sonnet / Opus，「成本大致中性」
+### Quick Write 上线：在几乎所有桌面 App 里说话打字
 
-Anthropic 为 Claude Enterprise 推出模型路由（beta）：管理员开启后，模型选择器默认切到 Auto，系统读取每段新对话的第一条消息，按任务类型选择 Haiku 5.5、Sonnet 5.5 或 Opus 5.5 及对应的推理档位。没有具体任务时（如打招呼）先落在 Sonnet；选定后整段对话通常沿用同一模型以保住 prompt cache。官方测试显示整体成本「大致中性」——复杂工作用更多 Opus，简单工作落到 Sonnet 与 Haiku，比「全员默认小模型」更能把前沿模型花在刀刃上。Analytics 新增页面可看 Auto 的使用分布与花费变化，按所选模型标准价计费、路由本身不额外收费。
+Claude 桌面端（Mac、Windows、Linux）推出 beta 版 Quick Write：按住快捷键，在几乎任何 App 或网页里直接听写，AI 自动清理口语；另一个快捷键可以起草回复或改写选中文本。Anthropic 强调只按住按键时监听、不截图、读取未选中文本前会请求许可、不存储音频（但会保存文本）。听写支持语言从 23 增至 **60 种**，语音模式从 15 增至 50 种；iPhone/Android 上 Pro、Max、Ultra 用户可用 beta 版「面对面口语实时翻译」；语音模式还能在通话中做演示文稿、文档和表格；Apple Watch 与 CarPlay 也可以语音用 Claude。
 
-来源：[Claude](https://claude.com/resources/articles/auto-model-router)
+来源：[Claude](https://claude.com/resources/articles/talk-instead-of-type) · [The Decoder](https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/)
 
-### 手机主屏小组件：让 Claude 自己生成，「App 关着也在刷新」
+### Arm 与 Anthropic 推 Model Hardware Standard：给机器人、工厂设备定「agent 接口标准」
 
-Claude 开始支持为 iPhone、iPad 与 Android 主屏生成自定义小组件，Pro、Max、Ultra 套餐的 beta 用户可用。用法是告诉 Claude 想看到什么、长什么样，它可在已连接的 App 或获准的网页里取数；会议准备、发布倒计时、订单列表、乒乓记分牌都是官方示例。组件在 App 关闭时每 15–60 分钟刷新一次，七天不打开应用则暂停更新；生成与后台请求都计入用量。限制也很直白：beta 期可能一次做不对，暂不能分享，多数健康与金融连接器不支持，需 iOS 26.4+ 或 Android 12+。
+Arm 宣布与 Anthropic、HHMI Janelia 合作，把 Model Hardware Standard（MHS）从实验室设备扩到机器人与工业自动化。这个模型无关的标准让 AI agent 在网络里发现、协调不同厂商的设备并下发命令：用自然语言描述生成参考文件，告诉 agent 一台陌生设备能做什么不能做什么；Arm 贡献的 Device Connect 让设备运营方指定哪些 agent 能连、能下发什么命令，安全限值在设备端执行。
 
-来源：[Claude](https://claude.com/resources/articles/make-widgets)
+早期伙伴包括 AWS（接入 Strands Agents 工具包）、英飞凌、Universal Robots；标准将以开源形式发布，Arm 计划 2027 上半年给出更多细节。Anthropic 的思路与 MCP 一致：不去造机器人模型，而是标准化 agent 与物理硬件的连接。
 
-### TeraWulf 52.5 亿美元垃圾债：Anthropic 为 8.6% 以上的利息兜底
+来源：[The Decoder](https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/) · [Anthropic](https://www.anthropic.com/news/model-hardware-standard-arm)
 
-据 Bloomberg，Anthropic 同意补贴一笔给自家数据中心项目融资的垃圾债的利息：TeraWulf 子公司发行 **52.5 亿美元**、2031 年到期的优先担保票据，用于肯塔基州 Justified 园区，三栋楼已与 Anthropic 签下 20 年租约；TeraWulf 向投资者承诺自身承担的收益率不超过约 **8.6%**，超出部分由 Anthropic 支付。这被视为已知第一例 AI 算力客户主动为数据中心业主分担借贷成本的交易。同一周，NYT 报道 Nscale 曾与英伟达洽谈财务担保以继续为 Anthropic 建园区，与 Ionic 的借壳合并谈判则已终止。
+### 为「嵌入式独立评估」立法：Anthropic 提七条原则
 
-来源：[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14-terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project)
+Anthropic 发布一份政策文件，为「把独立评估机构（IVO）嵌进前沿 AI 公司内部」的立法提出七条原则：法律应要求 IVO 既评模型风险、也评开发者安全管理做得如何；政府应在评估显示灾难性风险强证据时有权介入；优先覆盖最前沿的开发者及「失控」与「自动化 AI 研发」两类风险；并讨论访问权限、独立性、公开报告与政府行动的边界。Anthropic 称已开始嵌入外部评估团队，但现行条款与建议并不完全一致。
+
+来源：[Anthropic](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
+
+### Anthropic 披露俄罗斯招募行动：12 个账号用 Claude 做「假招聘」宣传
+
+Anthropic 发布威胁情报报告，与 OpenAI、Meta 同步披露一起针对外籍人员、为俄罗斯招募赴乌作战的行动：至少 **12 个账号**参与，其中一个活跃约三个半月后被自动化系统标记并封禁。招募方以司机、水管工、技术员等非战斗岗位、约 1.5 万美元一次性付款与约 2,500 美元月薪为诱饵，实际计划在对方抵达后送往前线；目标主要在南部非洲，也伸向亚洲、东欧、拉美与中东，主要经由 Meta 系平台接触。Amnesty International 称此类做法构成人口贩运。
+
+来源：[Anthropic](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+
+### Anthropic 经济指数「Undercurrents」：AI 高暴露行业生产率涨超 20%，就业与薪资暂未见影响
+
+Anthropic 的《Anthropic Economic Index report: Undercurrents》用 Claude 使用暴露度给美国行业分组：自 2022 年底 ChatGPT 发布以来，AI 高暴露行业的劳动生产率涨了 20% 以上，低暴露行业只有 3%。2025 年以来高暴露行业的生产率领先幅度达 13 个百分点，而按 2020–2024 年趋势推算只应领先 5 个百分点。但失业与薪资还看不到 AI 暴露带来的明显变化（Anthropic 承认其他经济力量也在起作用）。
+
+更细的数据有暗流：AI 高暴露职业里初级岗位就业不成比例地下降，全美调查中对失业的担忧上升，计算机专业大学入学人数下降；25% 美国企业报告在用 AI 工作（一年前 17%），信息业 46%。同期发布 12 月版月度数据（截至 10 月）。
+
+来源：[Anthropic](https://www.anthropic.com/research/economic-index-december-2026-report) · [数据发布](https://www.anthropic.com/research/economic-index-data-release-december-2026)
+
+### Claude Conjectures：[⭐ 深度推荐（详见深度阅读区）](#_2)
+
+来源：[Anthropic](https://www.anthropic.com/conjectures)
+
+### Scaling agents 报告：[⭐ 深度推荐（详见深度阅读区）](#_2)
+
+来源：[Anthropic Institute](https://www.anthropic.com/institute/scaling-agents)
 
 ---
 
 ## 国内大厂动态
 
-### 快手可灵 Kling 4.5 Preview：45 秒直出，先拍 480p 样片再出正片
+### DeepSeek 语音助手上线：四种音色，接入灵动岛
 
-可灵上线 Kling 4.5 预览版，会员优先体验，向部分企业客户与开发者开放 API，支持 MCP 与 CLI 调用。一次最长生成 **45 秒**，能放下铺垫、推进与转折；**16000 token** 的提示词可同时安排镜头顺序、画面特征、人物动作与叙事节奏，没写到的部分模型自行补全。多语种对白口型贴合、配乐与音效分层，复杂运镜（跟拍、环绕、穿行）保持连贯。新增「样片模式」：先用 480p 低成本验证拍法，确认方向后生成 1080p 正片；有分镜脚本的企业可用 API 的精准模式。
+DeepSeek 上线「语音助手」，支持陪聊、问答、查信息、帮写、帮分析；四种音色贝壳（活泼）、白浪（坚定）、海星（甜美）、暗潮（浑厚），带「智能搜索」开关；接入 iOS 灵动岛/实时活动，安卓侧适配荣耀灵动胶囊、小米超级岛，锁屏界面可挂断、关麦。
 
-来源：[IT之家](https://www.ithome.com/1/041/808.htm)
+来源：[IT之家](https://www.ithome.com/1/043/783.htm)
 
-### 字节 Seed3D 3.0：4K 几何、8K 纹理，部件级编辑直通机器人仿真
+### 字节 FORCE 大会：豆包日均 token 超 400 万亿，大模型业务 ARR 突破 500 亿元
 
-字节发布 Seed3D 3.0，生成最高 4K 几何分辨率与 8K 纹理的 3D 物体，面向工业设计与物理仿真。提供五档细节层级，可用 1–6 张参考图控制形状、颜色与图案，并生成对光照有真实响应的材质。技术上把复杂物体拆成水密部件，每个部件可单独编辑再精确装回，agent 可据此为部件加上质量、摩擦与关节，直接产出可供机器人测试的仿真模型。官方承认它在人脸、极小文字与低多边形风格上仍吃力。即梦可体验，火山引擎已宣布 API 但未给时间表与定价，第三方渠道已先行上架。
+字节跳动在 FORCE 原动力大会公布：截至 12 月豆包大模型日均 Token 调用量超 **400 万亿**，同比增长 6 倍；截至 11 月底大模型业务 ARR 突破 **500 亿元**；上半年火山引擎以 45.1% 营收份额居中国 MaaS 市场第一；年累计 Token 使用量超 1 万亿的企业从 2025 年的 100 家增至 500 多家。豆包工作上线不到 4 个月 DAU 突破 1200 万，飞书与豆包工作合计 ARR 超 65 亿元。
 
-来源：[The Decoder](https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/)
+来源：[IT之家](https://www.ithome.com/1/042/722.htm)
 
-### 字节 TRAE 上线 Agent Team：给打工人配一支「三省六部」
+### 字节发布豆包世界模型 Seed-World 1.0 Preview：单图生成可交互场景
 
-TRAE 推出 Agent Team：个人开发者可为项目定制包含产品、设计、研发、测试的专属智能体团队；企业可一键为团队配置职能 Agent。创建团队后系统先分配一名 Super Agent 作为团队助理，直接对用户负责，连接 GitHub 仓库后它会根据项目上下文「招兵买马」；示例中作者与它敲定了一个五人小组，含产品经理、研发、测试、运营与专门研究模型与提示词的 Harness 工程师。
+字节在 FORCE 大会上首次官方亮相豆包世界模型 Seed-World 1.0 Preview，定位「构建可交互、可探索的世界」：支持以一张图片生成可交互场景，用键鼠移动，或用对话指令/拖拽改变场景，长时间交互中保持空间结构与主体特征一致。目前为邀测阶段，尚未全面开放。
 
-来源：[量子位](https://www.qbitai.com/2026/12/517110.html)
+来源：[IT之家](https://www.ithome.com/1/042/670.htm)
 
-### Kimi K3.1 Pro 公布发布说明：为不推进「开放前沿」，主动剔除网络攻防数据
+### 腾讯混元 Hy Image 3.5 正式版：2K 图 0.2 元一张，主打「可编辑工作流」
 
-Interconnects 的开放模型综述援引月之暗面发布博客：K3.1 Pro 在开发中观察到后训练规模扩大后漏洞研究能力稳步提升，追查发现网络攻防内容混在中训练语料与 RL 环境里；初步实验显示若不剔除，该能力会随规模自然上涨。Kimi 的选择是在中训练与后训练两端移除相关数据。同篇综述还点名智谱 GLM 5.4 的循环 Transformer 版本被视为「令人失望的发布」，而 DeepSeek 是本季最稳定的开放模型构建者。
+腾讯混元发布图像模型 Hy Image 3.5 正式版，官方称较 9 月的 preview 综合能力提升超 30%，在设计师 GSB 盲测中文生图 +20%、图生图 +27%、多轮一致性 +50%；新增透明生成（带 Alpha 通道直出、图层分割）、组图生成（一组风格统一的系列图）、视觉指代（框选涂抹「改这里」）。支持最多 5 张参考图、2K 分辨率、10 多种语言画面文字。内部口径：与 Seedream 5.5 持平，仍落后 GPT-Image-2.6；2K 图腾讯云 API 定价 0.20 元/张，称同梯队最低。已上元宝、WorkBuddy、ima 等十余个内部应用。
 
-来源：[Interconnects](https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek)
+来源：[量子位](https://www.qbitai.com/2026/12/517675.html)
+
+### 阿里 HappyOyster 1.5：世界模型能实时听文本指令，1 秒内改剧情
+
+阿里巴巴发布世界模型 HappyOyster 1.5：新增实时文本指令控制，输入文本后约 **1 秒**画面响应（角色移动、视角转换等控制指令约 0.5 秒，和 Genie 4 相当）；可连续实时生成 3 分钟以上 720p 音画同出视频；引入「3D 增强型时空记忆」，把不同视角的场景统一锚定在三维坐标里。训练时从自生成画面继续推演以纠正长程漂移。官网可体验，新用户送 200 积分；API 将支持单次最长 10 分钟。
+
+来源：[量子位](https://www.qbitai.com/2026/12/517377.html)
+
+### 无问芯穹 EvoInf：让 agent 自己写 kernel，Day-0 适配四大国产芯片
+
+无问芯穹发布开源社区 EvoInf，首批开源 EvoKernel（算子优化）、EvoInfer（端到端推理优化）、EvoEngine（专属推理引擎）三个 agent 项目：通过 harness 层纵向沿编译路径下探、横向搜索 workflow 来自动审查、验证、优化高性能算子。
+
+官方数据：NVIDIA SOL-ExecBench 235 道任务中拿下 88 项单题第一；开源首日完成昇腾、沐曦、海光、摩尔线程四大国产平台的 Day-0 适配，GLM-5.3-Flash 单并发下端到端加速 **2.2–4.2 倍**；DeepSeek V4-Flash 算子优化成本不到对照模型 50%。背景：IDC 数据里国产 AI 芯片在中国市场份额从 2025 年的 41% 升到 2026 上半年的 63.9%，英伟达降到约 34%；12 月初 DeepSeek 刚开源其在昇腾平台的生产级推理代码。
+
+来源：[量子位](https://www.qbitai.com/2026/12/517805.html)
 
 ---
 
 ## 海外大厂动态
 
-### Perplexity 以 350 亿美元估值完成新一轮，英伟达「大量参投」
+### 英伟达承诺维持 Hugging Face 中立性
 
-Perplexity CEO Aravind Srinivas 在 LinkedIn 宣布公司完成新一轮融资，估值 **350 亿美元**，较 2025 年 9 月的 200 亿美元接近翻倍，英伟达「大量参投」，融资规模未披露。他同时给出转型数据：企业业务占收入 **48%**，覆盖财富 100 强中的 52 家；年内处理超 1 千万亿（quadrillion）token，其中 **74%** 是 Computer 或 Teammates 里的 agent 任务。TechCrunch 的解读是：浏览器叙事退潮、消费级 AI 经济性遭质疑之后，企业 agent 仍在吸金。
+据彭博社，为打消外界对近 130 亿美元收购 Hugging Face 的疑虑，英伟达企业 AI 产品副总裁 Justin Boitano 承诺保持平台中立：「我们绝不会辜负这 1800 万用户的信任……我们要收购的资产就是这个社区。」英伟达 9 月宣布收购计划后，部分业内人士与民间团体担心其进一步巩固 AI 芯片主导地位。Boitano 的说法是，随着更多人用上便宜模型，算力需求最终会增长，「长期看整个行业能卖更多硬件」。
 
-来源：[TechCrunch](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/) · [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says)
+来源：[IT之家](https://www.ithome.com/1/043/806.htm)
 
-### Cloudflare 签下 7 年 86 亿美元算力大单，甲骨文阿比林园区竣工、云营收增 80%
+### 英伟达股价 49 个交易日腰斩，黄仁勋身家蒸发近千亿美元
 
-Cloudflare 宣布与一家未具名美国 AI 实验室达成 **7 年、86 亿美元以上**的协议，其中 **79 亿美元**为 CPU 基础设施——按其公告口径，这是 Cloudflare 首次把硬件专门划给单一客户，公司同时上调了收入指引。甲骨文方面，FY27 第二财季营收 221 亿美元、同比增长 38%，云收入 143 亿美元、增 80%，均超预期；官方同日宣布得州阿比林 GW 级 AI 数据中心园区竣工，云容量提前交付。
+据 Business Insider 与彭博亿万富翁指数，英伟达股价从 10 月 28 日至 12 月 15 日累计下跌约 **45%**，12 月 15 日收于 119.22 美元，年内跌约 35%；黄仁勋净资产从 10 月初约 1980 亿美元的峰值降至约 1030 亿美元，跌至第 18 位，排在字节张一鸣（1080 亿美元，第 17）之后。同一时期相关报道称公司 49 个交易日内市值蒸发 **2.9 万亿美元**。背景包括芯片出口管制听证会与相关风波。
 
-来源：[Cloudflare](https://cloudflare.net/news/news-details/2026/Cloudflare-Announces-8-6-Billion-Agreement-with-Leading-AI-Company/default.aspx) · [Reuters](https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/) · [CNBC](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) · [IT之家](https://www.ithome.com/1/041/843.htm)
+来源：[IT之家](https://www.ithome.com/1/043/196.htm)
 
-### 韩国「全民 AI」今日上线：本国模型免费给全民用，官方称达付费版九成
+### Meta 2027 议程：企业版 Muse 上半年推出，新设备与 WhatsApp AI agent
 
-韩国总统李在明在 X 宣布，政府主导的「全民 AI」于当地时间 15 日上午 10 时上线，由 SK 电讯、KT、Kakao 三大财团承建，覆盖 App、网页、电话、短信、电视等入口，全部跑在本国模型上。科学技术信息通信部副总理裴庆勋此前称其性能达到海外付费 AI 的 **90%**；但 Artificial Analysis 给相关模型的智能指数只有 **8–11 分**，而 Anthropic 旗舰为 65。政府 2027 年计划投入约 1.89 亿美元，主要是 GPU 等算力，12 月 15–30 日先做公开测试。韩国是全球付费 AI 渗透最高的市场之一（9 月 ChatGPT 应用月活 2470 万，接近全国人口一半）。
+The Information 获得内部备忘录：Meta 首席产品官 Chris Cox 列出 2027 年 AI 议程——上半年推出面向大企业的 Muse，新一批 AI 设备，以及 WhatsApp 里的 AI agent。同一天另有消息：Meta 把驱动 Muse 的语音到语音模型 Muse Realtime Voice 通过 API 向开发者开放，在 Artificial Analysis 的 Speech-to-Speech 指数上排第 5。
 
-来源：[Reuters](https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/) · [The Decoder](https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/) · [IT之家](https://www.ithome.com/1/041/841.htm)
+来源：[The Information](https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027) · [The New Stack](https://thenewstack.io/meta-muse-realtime-voice/)
 
-### Apple 智能中国首秀：iOS 27.3 接入阿里千问，同时推迟 Watch 上的两项隐私功能
+### 微软 365 Copilot 付费座位约 3800 万：10 月财报里被「藏起来」了
 
-12 月 15 日，iOS/iPadOS 27.3 与 macOS Golden Gate 27.3 推送，首批 Apple 智能面向中国用户开放：实时翻译、写作工具、视觉智能、照片消除、通知摘要等；Apple 与阿里巴巴合作，在部分体验中接入千问，用户可在 Siri、写作工具与视觉智能里直接调用其文本与图像理解能力。官方明确本次不含 Siri AI 与 WWDC 2026 宣布的下一代功能。另一侧，因隐私争议，Apple Watch 上的 Siri Recap 与 Live Rewind 被推迟发布以「打磨并回应反馈」。
+The Information 援引知情人士：微软 9 月底有约 3800 万个 Microsoft 365 Copilot 付费座位，但 10 月财报没有披露这个数字——因为季度环比增速已骤降到 15%。
 
-来源：[IT之家](https://www.ithome.com/1/041/823.htm) · [Apple Newsroom](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/) · [IT之家·推迟](https://www.ithome.com/1/041/826.htm)
+来源：[The Information](https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply)
 
-### 微软 IIS 漏洞引发攻击潮：约 80 个美国各级政府机构被 AI 工具攻破
+### 美光 Q1 营收同比 +366%：净利 472 亿美元，再加 250 亿美元在美国建 HBM 封装基地
 
-路透报道，在微软 IIS 一个近期曝光的漏洞被利用后，NASA、能源部、专利商标局及其他近 **80 个**联邦、州与地方政府机构遭到新一轮攻击，黑客在过程中使用 AI 工具。参与追踪的 SocRadar CEO 称「有了 AI，攻击者行动速度最高可达过去的 100 倍」。两家黑客不慎把自身数据暴露在公网，才让多家安全公司发现政府机构被入侵的规模；受害名单与攻击步骤在路透查阅的原始数据中有记录。同日另有一条：美国约 80 个机构之外，微软 365 服务刚恢复又出现中断。
+美光 FY2027 Q1 营收 636.1 亿美元（同比 +366%），高于 621.2 亿的预期；净利润 472 亿美元（+801%）。公司计划投资 **250 亿美元**在纽约州建首个美国本土的 HBM 先进封装基地，预计 2031 年投产；另与 Wolfspeed 签 6 亿美元协议联合开发 300mm 碳化硅。另一侧，The Information 称阿里、字节、腾讯正试图压减与三星、SK 海力士的多年期 DRAM/NAND 合约数量与价格——存储涨价的压力已传到买方。
 
-来源：[IT之家](https://www.ithome.com/1/041/828.htm)
+来源：[CNBC](https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html) · [IT之家](https://www.ithome.com/1/043/791.htm) · [The Information](https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix)
 
-### 联合国小组列出 AI 对儿童的 10 大风险领域；SMIC 创始人承认差距扩大
+### AI 驱动的攻击潮波及保险公司与国务院：Allstate 断服数周，国务院部分系统下线
 
-联合国一个科学专家小组发布报告，指出 AI 系统设计时很少考虑儿童需求，并列出 **10 个风险领域**，包括隐私泄露、性剥削、强迫性使用与情感依赖，目标是给「以儿童为中心的 AI 安全规则」提供依据。另一条产业侧信号：中芯国际联合创始人谢志峰表示，中国芯片制造曾经只落后台积电约一年，如今已落后 **五到六年**，且在美国限制下差距仍在拉大。
+美国保险公司 Allstate 在 12 月 15 日的 SEC 文件中称，因「疑似 AI 驱动的攻击」已断服数周：11 月 18 日发现可疑活动，随即关停应用、临时限制访问，客服、代理支持与新业务受影响；攻击者身份、工具、是否触及客户数据都尚未确认，也没有独立取证结果公布。周四，美国国务院在「潜在安全事件」后下线部分系统（路透看到的内部备忘录）。背景是 12 月 9 日披露的微软 IIS 漏洞被利用，约 80 个联邦、州与地方机构中招（详见 12-15 简报）；The Decoder 指出开源模型（如 DeepSeek 最新版）现在能以更低成本达到约半年前西方前沿模型的攻击水平。
 
-来源：[NYT](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html) · [Tom's Hardware](https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment)
+来源：[The Decoder](https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/)
+
+### 鸿海子公司近百颗英伟达 B200 芯片失窃
+
+据日经亚洲，鸿海旗下 AI 服务器制造商鸿佰科技解雇数名涉嫌参与英伟达 B200 芯片盗窃案的员工：新竹湖口厂疑有近百片芯片失窃，涉案人员至少十余名，初估金额超 2000 万新台币（约 405 万元人民币）；警方 11 月中旬接报案，已有 12 人遭羁押禁见。芯片可能是线上的 GPU 半成品，型号与流向待查。鸿海称发现货运数据异常后主动报警，营运未受影响。
+
+来源：[IT之家](https://www.ithome.com/1/043/784.htm)
+
+### Thinking Machines 开放 Inkling Interaction 预览：全双工实时交互，语音榜第一
+
+Thinking Machines Lab 开放 Inkling Interaction 的美国免费预览——一个把「交互性」做进模型本身的全双工模型：可以同时看摄像头/屏幕、听、说，自己决定何时插话、何时闭嘴。属 Inkling 2 家族，总参数约 **410B**、激活约 11.6B；音频 token 率从 20Hz 降到 10Hz，全双工训练数据扩 4 倍到 4000 亿 token，另有 5000 亿 token 长上下文 mid-training。
+
+它用 fork 式解码实现并行输出：主对话流甩出一个工具调用，同一个模型的分支去搜、去建，结果并回主线而主对话不中断。演示包括辅导学生做题并实时纠错、在医生-病人对话中保持安静、共享屏幕教改 Mac 设置、通过 MCP 控制机器人。免费预览每天 15 次、每次最长 6 分钟；Interaction API 只对设计伙伴开放并设候补名单。据报道 Artificial Analysis 语音到语音指数 86.9，为该榜最高。
+
+来源：[Thinking Machines](https://thinkingmachines.ai/news/inkling-interaction/)
+
+### Mistral 5：[⭐ 深度推荐（详见深度阅读区）](#_2)
+
+来源：[Mistral](https://mistral.ai/news/mistral-5/)
 
 ---
 
 ## AI 研究前沿
 
-### LingSante-3.1-flash：560B 医疗 MoE，要「在环境里把活干完」
+### Theta：一个「读权重」的基础模型，把任意神经网络压 2 倍
 
-蚂蚁系的 LingSante-3.1-flash 是总参 **560B**、激活 25B 的开源 MoE，目标是医疗推理与专业判断而不牺牲通用能力。论文的多阶段训练管线从知识获取逐步过渡到工作流执行：模型需要解读不断更新的证据、决定去查什么、并在环境里行动交付结果，而不是只答医学选择题。它是本周 HF 日榜票数最高的论文，也代表「垂直模型」的形态正从问答走向临床 agent。
+Theta 是一族 transformer 自编码器（200M / 1B / 3B），不用标签，在从 320 万个 Hugging Face 模型里筛出的 5 万个开源模型的 1700 亿个权重 token上预训练，学的是「编码和解码神经网络权重本身」：把任意网络权重压缩 2 倍到平滑可微的潜空间，再解码回可用权重。只做重建预训练，就自带嵌入、重建与精修、潜空间优化三种能力；同等算力下，加大模型比多喂 token 更划算。
 
-来源：[论文](https://hf-mirror.com/papers/2612.16318)
+来源：[论文](https://hf-mirror.com/papers/2612.25075)
 
-### Lento 1.0：用「最小完整接口」让小型开源 VLM 实时操控机器人
+### Delta-Softmax Attention：给全注意力装「按 key 擦除」，显存常数级
 
-机器人操控 agent 普遍依赖远程大模型 API，慢；小型开源 VLM 快但在操作任务上明显落后。Lento 1.0 把问题定位在 VLM 与硬件之间的「动作与反馈层」，提出最小完整接口：只暴露完成任务必需的状态与动作信号，去掉冗长思维链代码与堆积的视觉历史。论文称由此让紧凑开源模型达到实时控制，同时保留泛化能力——「能力在接口，不在参数量」的一次实证。
+针对长上下文里的老问题——append-only 注意力内存线性增长、固定大小递归有秩上限、衰减式注意力会冲掉长期事实——论文提出 Delta-Softmax Attention：用带阈值的余弦核做 key 选择性擦除，抗干扰擦除容量随维度指数增长，同年龄的持久事实零衰减；页对齐内核加 Survival-Time RoPE 把训练时的软衰减变成推理时的物理页删除，支持 0.0 B/tok 的 3:1 混合架构，测试时算力的 log-slope 翻倍；8 倍超秩覆写场景下可解，零困惑度差地删除过期页。
 
-来源：[论文](https://hf-mirror.com/papers/2612.18627)
+来源：[论文](https://hf-mirror.com/papers/2612.20844)
 
-### From My Robot to Yours：把调试经验蒸馏成「技能」，换个机器人不用重训
+### CertMem：agent 的长期记忆该回答「确定答案」，而不是挑一个赢家
 
-机器人开发者调试任务时会积累大量隐性经验，换机身、换相机、换场景通常要重新采数据重训权重。该论文换了个思路：让编码 agent 把这些经验蒸馏成显式任务技能，另一个 agent 无需新数据即可适配到不同机器人。配套的 OpenSauce 是框架与共享库，论文强调这是「经验可迁移」的最小验证——与 Project Vellum 遥相呼应：知识供给决定上限。
+现有 agent 记忆默认「事实冲突必有一个赢家」——让模型挑版本、用新覆盖旧、或在读时合成一个值。论文指出，当证据只是部分排序（晚记录、未核实的报告、无日期的陈述）或事实依赖已变更的旧事实时，记忆会给出自信但无依据的答案。CertMem 借用不一致数据库理论里的「certain answers」：把每轮抽取的事实存成带键的版本，只在所有相容解释都同意的部分作答。
 
-来源：[论文](https://hf-mirror.com/papers/2612.17072)
+来源：[论文](https://hf-mirror.com/papers/2612.24625)
 
-### RSI-Compass：给「自我改进」造一个可复现的评测框架
+### More Agents, More Echo：多 agent 越加越差，因为「回音」放大了共识
 
-现有 AI 自我改进的评测各自为政，难以判断 agent 是否真的从研究经验中学到东西。RSI-Compass 定义可扩展框架，覆盖自主研究、自我改进与递归自我改进三层，配套长周期 ML 与科研工作流任务，用来做「同一 agent 自我迭代 N 轮后是否更强」的对照实验。配合 DeepSeek 在模型卡里公布 RSI 基建基准，这类「元能力评测」今年首次成体系出现。
+当支持正确答案的事实分散在不同 agent 手里、而大家共享的事实指向错误方向时，多 agent 系统会跟着共享事实走，而且加 agent 会让它更糟——社会心理学里叫 hidden-profile trap。论文把失败归因于系统自己造出的「echo」：agent 把消息花在收件人已经知道的东西上，每多一个 agent 就把共享事实再重复一遍。他们做了一条「back-channel」让各自掌握的信息可见，让每条事实能到达还没掌握它的 agent。
 
-来源：[论文](https://hf-mirror.com/papers/2612.18769)
+来源：[论文](https://hf-mirror.com/papers/2612.24280)
 
-### Qwen-Image-2.1：统一文生图与多图编辑的开源基础模型
+### OpenPhysics-Bench：给「自主 AI 研究」出 41 道物理开放题，agent 推进了 30 道
 
-阿里发布 Qwen-Image-2.1，把文生图、单图与多图编辑统一到一个底座，主打「通用、快、强」：现有开源模型多专精文字渲染、人像或美学，闭源方案的通用能力又依赖不透明的 agent 管线与重算力。论文给出了与闭源模型的对比与推理成本数据，权重已随论文放出。它的 GGUF 衍生版本据 Interconnects 统计是史上增长最快的本地模型之一。
+OpenPhysics-Bench 收录 50 个物理研究任务（7 个子领域），其中 41 个是开放研究问题；每个任务有文献参考与程序化验证器。用 20 种模型-harness 组合跑了 1200 次自主研究（每题 6 小时预算），agent 在 **41 个开放问题中的 30 个**上推进了已有研究参考；更擅长用严格证明与可验证计算推进既有结果，而不是提出新构造或做优化。独立验证与文献查重后，另有 35 个新科学结果。基准本身有领域专家评审、对抗性验证器测试与轨迹审计。
 
-来源：[论文](https://hf-mirror.com/papers/2612.18943)
+来源：[论文](https://hf-mirror.com/papers/2612.18501)
 
-### Robota-RSI：不碰模型权重，只让 harness 自我进化
+### Dragstrip：通过率接近饱和时，看 agent 写的 GPU 程序快不快
 
-Robota-RSI 研究机器人使用 agent 的「外壳」自我改进：编码 agent 根据执行反馈修改 harness 指令与可执行工具，模型权重全程冻结。流程分三段——预训练阶段学一个跨任务共享策略与工具库，整合阶段把工具组合、检查与恢复打包成原生技能，后训练阶段在目标任务上继续微调 harness。与前述 Lento 的接口思路互补：机器人 agent 的增益越来越来自「外壳工程」而非换基座。
+把 258 个 OpenMP C++ 程序移植到 CUDA，用隐藏输入验证正确性，并在 H100 上与手写 CUDA 比速度。15 种模型-agent 配置里，通过率最高的四家能解 95–97% 的任务，但「还比直接移植快 10 倍以上」的覆盖率只有 29%–59%；Astra 6.2 比 Sol 6.1 少通过一题，但超过 10 倍的题数分别是 153 对 74。在通过率几乎相同的情况下，选哪个 agent 能让达标程序数量差出一倍多。
 
-来源：[论文](https://hf-mirror.com/papers/2612.13193)
+来源：[论文](https://hf-mirror.com/papers/2612.21036)
+
+### Do Loops Count as Reasoning Steps?：循环层多在「微调」猜测，而不是「多想几步」
+
+循环语言模型（looped LM）把同一段 Transformer 层反复跑。论文检查开放权重模型的循环行为并干预隐状态：循环并不一般对应推理步骤——后一圈老老实实提升已有预测概率的比例是 42%–68%，改掉 top-1 token 的只有 3%–22%；推理准确率的增益在默认循环数附近就饱和；最后一圈仍在为后面的 token 建表征，非循环模型是在前几层做这件事。
+
+来源：[论文](https://hf-mirror.com/papers/2612.25599)
+
+### π1：[⭐ 深度推荐（详见深度阅读区）](#_2)
+
+来源：[The Decoder](https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/)
 
 ---
 
 ## 行业观点与解读
 
-### Interconnects 第 26 期：两份联邦法案正把开源模型推向「实名制」
+### FT：Sergey Brin 亲自接管 Google AI，Jeff Dean 与 Shazeer 出走与「集中化」有关
 
-Nathan Lambert 的开放模型综述把政策放在最前：SAFE AI Act 草案要求把微调与修改的责任回溯给原始模型开发者，并设强制安全框架（很可能演变为 CAISI 的许可制）；TRACE Act 则要求从 Hugging Face 与 GitHub 下载开放权重时做 KYC，中国等「受关注国家」的模型自动进入该机制。加上国防部承包商禁用 DeepSeek，作者担心「滑坡」——从中国模型扩到全部联邦机构，再到公共部门。他的判断是：两案在本届政府下通过概率不高，但州层面的跟进会让开源监管变得更碎、更难跟踪。
+《金融时报》长文写 Brin 在 Google AI 战略中日益直接的角色：没有高管头衔，但把决策向加州总部集中。今年 8 月 5 日的领导层调整后，Koray Kavukcuoglu 出任 DeepMind 负责人（Demis Hassabis 转任董事长），并从伦敦搬到加州、「在 Brin 旁边的工位」领导 Gemini 开发；Google 发言人称他拥有重大决策的最终权限。同期离职的人包括 Jeff Dean 与 Oriol Vinyals（与老同事创办 Discovery Loop）、Noam Shazeer（6 月离职加入 OpenAI）。
 
-来源：[Interconnects](https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek)
+Brin 今年春天在备忘录里写道「要赢下最后的冲刺，必须紧急弥合 agentic execution 的差距」。报道还提到他主导算力分配、削减 Gemini 内部多个研究项目的资源。
 
-### Dean Ball：保险可能是前沿 AI 治理的中间道路
+来源：[FT](https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0)
 
-OpenAI 网站刊出 Dean Ball 的长文（作者注明仅代表个人）：在「FDA 式审批」与「纯咨询无约束」之间，保险是最被低估的第三条路——价格机制会自动在安全与创新间找平衡。他的具体设计是：要求大型开发者对「内部部署的失控损失」投保，因为失控是二元状态（要么控制住了要么没有），天然适合承保；保险公司会自聘独立评估机构去审查开发者的测试实践、基础设施安全、对齐属性与监控工具，评估机构由此获得收入与独立性；若法律强制投保，保费本身就能给前沿「限速」。他也承认难点：这样的保险产品今天还不存在，承保能力需要从零生长。
+### OpenAI 的「判断力气泡」：再强的 AI 顾问也替代不了你的判断
 
-来源：[OpenAI](https://openai.com/index/is-insurance-the-answer)
+OpenAI「下一个经济体」系列第三篇随笔（作者注释：仅代表个人，不代表 OpenAI）。论点：就算 AI 变成无所不知的「超级顾问」，劝告也不是免费的——从顾问的脑到你这里之间有通信成本：要理解就得花时间与心力，颗粒度越细的指令越消耗你。作者把这圈「被建议与当木偶之间」的保护空间叫 judgement bubble：在这个半径之内，你的判断赢不是因为它更对，而是因为它已经在你的脑子里、没有通信开销。翻译、医生、律师都受同一条约束。
 
-### 密码学家 Grubbs：限制 AI 做密码学研究，可能反过来伤害网络安全
+来源：[OpenAI](https://openai.com/index/the-judgement-bubble)
 
-The Decoder 报道密码学家 Paul Grubbs 的批评文章：NSA 推动各大实验室限制密码分析研究后，Anthropic 收紧了使用条款——禁止用 Claude 开发新的破解加密方法或求解相关数学问题，并承认可能误伤数论与复杂性理论的正当研究。Grubbs 指出前沿模型已开始拒绝同事的常规学术请求，而防御方恰恰需要模型来对抗新发现的漏洞、设计替代方案；在密码学里「攻」与「守」本就不易分割，安全证明常要以攻击建模为基础。他的长期担忧更重：没有模型加持的密码学界将在论文、经费与招生上全面落后，等于让政府以安全之名控制「生产新知识的工具」，这是新一轮「密码战争」。
+### Raschka：开源与闭源前沿的「时间差」是 106 天
 
-来源：[The Decoder](https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/)
+用 Artificial Analysis 的 Progress Index 量：截至 12 月 16 日，最强开源权重模型落后闭源前沿 **106 天**——Claude Fable 5.1 在 9 月 1 日首次追平 Kimi K3.1 Pro 的进度指数（337 分），Kimi 权重 11 月 4 日开放，相差 64 天；12 月 3 日这个差距是 93 天，13 天后 Kimi 仍是开源第一，于是 93+13=106 天。按 AA Intelligence Index，Kimi K3.1 Pro 仍领先开源，DeepSeek V4.1 Flash 1214 每任务便宜很多；作者提醒 context compaction 可能改变榜首归属。
 
-### Raschka 补了一张欧洲地图：RMSNorm 与 DeltaNet 是欧洲给中美模型的「反向箭头」
+来源：[Sebastian Raschka](https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html)
 
-继「中美大模型架构如何互相借道」之后，Sebastian Raschka 画出欧美之间的依赖图。美国与中国流向欧洲的例子很多，比如 Mistral 7B 同时用了 Google 的 GQA 与中国的 RoPE；欧洲反向输出他只找到两条硬的：一是 2019 年爱丁堡与苏黎世学者提出的 RMSNorm，四年后被 LLaMA 用来替代 LayerNorm，此后几乎成为标配；二是 2021 年瑞士 IDSIA 把 delta rule 用于线性注意力，后来与 Mamba-2 的衰减门结合成 Gated DeltaNet，被 Qwen3-Next 用在 48 层中的 36 层。他呼吁读者补充更多「向左的箭头」——这份架构谱系图本身就是一个可检索的知识库雏形。
+### Raschka：与其封开源模型，不如先给每家公司配个安全部门
 
-来源：[Sebastian Raschka](https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html)
+针对 AI 辅助网络攻击与「禁止开放权重模型」的呼声，Raschka 的论点：很多攻击本来靠「像样的基础安全措施」就能防住；更该担心的是有钱有 GPU 的团体，如果明天停发开放模型，他们只会自己从零训练；限制开源权重是创可贴，长期可能更糟。他建议：先给受托保管数据的公司和机构设定最低网络安全要求，再谈监视每台自己电脑上能跑的模型——「公司大到有 HR 部门，就该大到有网络安全部门」；还有网络保险与强制安检。
 
-### 苏剑林 Any-Gram：一次训练，随时当 1-gram 到 ∞-gram 用
+来源：[Sebastian Raschka](https://sebastianraschka.com/blog/2026/cybersecurity-and-open-weight-llms.html)
 
-科学空间新文介绍小工具 any-gram：只需训练一次，就能随时把模型当 1-gram、6-gram 乃至 ∞-gram 统计语言模型使用，代码已开源于 GitHub。出发点很具体——BytePiece 已迭代到 0.9.3，作为 tokenizer 在压缩率与 BPB 上都有竞争力，但它优化的是 uni-gram 的 BPB，而 LLM 优化的是带上下文的高阶条件概率 BPB，两者目标并不一致；any-gram 是想在 tokenizer 层面把「词表压缩」与「高阶统计」的评估打通。对做分词与数据管线的人来说，这是一个可以直接拿来跑的基准工具。
+### Interconnects：Hugging Face 的「下载量」还信得过吗
 
-来源：[科学空间](https://spaces.ac.cn/archives/12048) · [GitHub](https://github.com/bojone/any-gram)
+Nathan Lambert 的开放模型生态系列：HF 下载量长期是开放生态最流行的采用指标，但近月出现两个新趋势——整体下载放缓（HF 团队改动了工具链，口径需要校准）、本地模型（尤其 GGUF 格式）采用量激增。这让分析变糊涂，却也讲出有趣的故事，比如小模型的下载量远超大的。
+
+来源：[Interconnects](https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads)
+
+### 苏剑林 BytePiece 1.0.0：第一次引入「高阶训练算法」
+
+科学空间宣布 BytePiece 1.0.0，从 0.9.4 直接跳到 1.0.0——因为首次引入「高阶的训练算法」，作者认为算得上里程碑。BytePiece 是以最小化 BPB 为目标的 Unigram Tokenizer；作者提醒 BPB 更小不等于与 LLM 结合的端到端效果更好（正如 BPE 的压缩率更大不等于端到端更好）。代码开源在 GitHub。对做分词与数据管线的人值得一读。
+
+来源：[科学空间](https://spaces.ac.cn/archives/12052) · [GitHub](https://github.com/bojone/bytepiece)
+
+### 美国四州联合起诉：[⭐ 深度推荐（详见深度阅读区）](#_2)
+
+来源：[IT之家](https://www.ithome.com/1/043/119.htm)
 
 ---
 
 ## 值得关注的视频
 
-### ⭐ a16z：Reid Hoffman 谈 AI 时代「游戏规则」怎么重写
+### ⭐ a16z：The Big Ideas Shaping 2027
 
-a16z 播客请回 Reid Hoffman，与 Erik Torenberg、Josh Elman 复盘过去一年：编码、实验与创业的成本都在骤降，但转型会不均匀地到来——coding agent 已经爆发，agentic 工作流在经济其余部分扩散得慢得多。推荐给在评估「AI 到底改变了什么、还没改变什么」的人。
+a16z 年度预测特辑（配套 Big Ideas 2027 报告，46 条预测）：AI agent 在长期目标里反过来给人派活（「AI 打电话让负责人调薪酬」），脑机接口的突破年，高中生做十亿美元公司，冰箱在你想起来之前自动补货。适合一次性看完明年的风向清单。
 
-来源：[a16z](https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn)
+来源：[a16z](https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB)
 
-### ⭐ Lenny's Podcast：Jeff Patton 谈「AI 没有改变什么」
+### ⭐ Latent Space：The State of Agent Engineering——LangChain 的 Harrison Chase 与 Julia Schottenstein
 
-《User Story Mapping》作者 Jeff Patton 做客 Lenny's，主题反潮流：产品基本功没变，AI 常常只是让团队「更快地做蠢事」。他讲 output/outcome/impact 的区别、为什么许多 AI 产品只是「会跳舞的熊」，以及为什么该停用「As a user, I want…」的用户故事格式。AI 产品经理值得花一小时。
+给 agent 一个目标、清完代码库的 bug，它把 repo 删了——agent 工程最真实的问题往往不像 benchmark。这期聊 agent 工程的现状与 LangChain 的观察，做 agent 的人值得听。
 
-来源：[Lenny's Newsletter](https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what)
+来源：[Latent Space](https://latent.space/p/langchain-agents/)
 
-### Hard Fork：芯片如何成为 AI 经济的中心
+### Lenny's Podcast：Google 是怎么把 AI 领先拿回去的——Melvin Johnson
 
-NYT 的 Hard Fork 12 月 11 日一期讲「万物中心的芯片」：内存与算力短缺如何传导到每一家 AI 公司，以及芯片之外的下一个瓶颈。适合补硬件供需背景。
+「How on earth did Google take the AI lead?」：从「被煮熟的」到发布年度模型，Google 的产品与模型节奏怎么翻盘。适合想理解 Gemini 4 Neon 之后 Google 回来的人。
 
-来源：[Hard Fork](https://www.nytimes.com/column/hard-fork)
+来源：[Lenny's Newsletter](https://www.lennysnewsletter.com/p/google-is-cooking)
 
-### ⭐ B站·两个人在吃饭：AI 日报第 73 期，Skydive、豆包下线与 Gemini 智能体一天讲完
+### ⭐ B站·阿拉斯加凯：科技日报 12.18，英伟达一周蒸发 2.9 万亿，同周 AI 翻出 1593 年莎士比亚文件
 
-第 73 期共 11 条：Skydive 与 GPT-6.1 Terra、额度与隐私限制、豆包手机智能体昨晚 22 点下线与努比亚补偿、Gemini 新智能体四国上线等，节奏紧凑、链接完整，适合当天快速补齐。
+把「钱在跌、能力在涨」的两条线并排讲：英伟达股价与同周 AI 在文献里的进展，视角全、链接也全。
 
-来源：[B站](https://www.bilibili.com/video/BV1nzUczLEtL)
+来源：[B站](https://www.bilibili.com/video/BV1RnUtzGERN)
 
-### ⭐ B站·阿拉斯加凯：科技日报 12.15，Project Vellum 的出版业视角
+### B站·白光star：AI 日报 12-18 第 78 期，四州同时起诉五家
 
-这期从做出版的人的角度拆 Project Vellum：扫描最多 2000 万本书、包下扫描仪产能两个月、Golden List 与切脊销毁，并给出一手链接。国内报道多转述法庭文件，这期补充了出版链条一侧的解读。
+围绕四州起诉 OpenAI、Anthropic 等五家展开，想快速了解诉讼要点可以听这一期。
 
-来源：[B站](https://www.bilibili.com/video/BV1RaUFzcEf9)
+来源：[B站](https://www.bilibili.com/video/BV1J8U4z7EQw)
 
-### B站·白光star：豆包手机下线，第 75 期专讲「AI 接管手机遇阻」
+### B站·两个人在吃饭：DeepSeek 的前世今生——做量化的团队怎么做出大模型
 
-第 75 期围绕豆包手机停服展开，兼顾 DeepSeek IPO 传闻的拆解；对关心国内手机智能体路线的人，是一份当天最完整的复盘。
+12-16 的一期长视频，从量化团队讲到 DeepSeek 的模型路线，适合补 DeepSeek 的背景。
 
-来源：[B站](https://www.bilibili.com/video/BV1UkUFzWEvx)
+来源：[B站](https://www.bilibili.com/video/BV1vym1zdEEa)
 
-### B站·进化中的阿陈：Krypton 与 GPT-6.5 的传闻拼图
+### B站·AI日报·肥鱼速览 12 月 18 日：英伟达股价腰斩、Mistral 5 开源、Anthropic 公开生物猜想
 
-这期把两条未证实的线放在一起：Gemini 4 Krypton 在内部环境被「隐藏路由」、单周处理量 4.4 万亿；OpenAI 在 Astra 系统卡里提到更强的内部模型，引发 GPT-6.5 猜测。当作传闻看待，但它把线索来源列得很全。
+当日要闻速览，把英伟达、Mistral、Anthropic 三条主线放在一条视频里。
 
-来源：[B站](https://www.bilibili.com/video/BV1wsUPzpEsh)
+来源：[B站](https://www.bilibili.com/video/BV1fXUtznEYG)
 
 ---
 
 ## 灵感种子
 
-**入口之争会先于模型之争分出胜负。** 同一天里，OpenAI 从桌面外部接管 Mac，Google 从手机系统内部长出 Agent，豆包则因 App 生态不授权而退场。三件事指向同一结论：系统级智能体的可行性取决于「谁握有授权」，而不是「谁模型更强」。如果你在做 agent 产品，现在就该问：我的能力建立在哪个平台的授权之上？平台改一次政策，我的产品还剩什么？
+**科学发现的组织形式正在被重写。** Anthropic 把几百条 AI 生成的猜想做成公开目录并悬赏验证，Google.org 用基金给 AI 假设「配实验室」，OpenPhysics-Bench 把自主研究变成可打分的题，AI 从旧文献里翻出 1593 年莎士比亚的诉讼记录。四条线指向同一个新分工：模型负责「出题」，人类负责「验题」。如果你在做科研工具，机会不在生成假设，而在验证工作流的调度与记账——谁能把实验室做成一个可按猜想下单的市场，谁就握住了下一个十年的入口。
 
-**算力扩张正在金融化，风险开始被定价。** Anthropic 为 TeraWulf 垃圾债 8.6% 以上的利息兜底，Cloudflare 把硬件专门划给一家未具名实验室七年，甲骨文把 GW 级园区当财报亮点。这些交易的另一面是：AI 资本开支从股权融资转向债务与长约，一旦模型收入增速不及预期，最先暴露的是这批带利息的合同。关注「AI 相关的信用利差」可能比关注模型榜单更早看到周期拐点。
+**网络安全成了第一场「agent 对 agent」的实战。** Gemini Titanium 48 小时挖出 100 多个零日，OpenAI 的 GPT-6 Cyber 让「传统 exploit 稳定失败」的条件失效，DeepSeek 开源模型在黑客基准上名列前茅，Allstate 与美国国务院接连断服——攻守双方都已自动化，而防守方的瓶颈在验证与分诊。这意味着安全采购清单里会出现「模型对模型的演练预算」，也意味着「谁拿到了受限的防守模型」成为新的准入问题。
 
-**「自我改进」正在变成一张可采购的清单。** DeepSeek 在模型卡里公布 RSI 基建与昇腾 kernel 两个自建基准，RSI-Compass 在学术侧定义自我改进评测，Robota-RSI 则演示不动权重只改 harness。三条线合起来说明：RSI 不再是哲学词，而是可以打分、可以招标、可以卡脖子的工程科目——对国内团队，「为国产芯片写 kernel 的能力」可能是下一个最值钱的隐性技能。
+**「每兆瓦 token」正在取代 FLOPS 成为新的计价单位。** OpenAI 自研芯片的第一份 agent 基准给出 2210 万对 129 万的每兆瓦吞吐对比，英伟达股价 49 天蒸发 2.9 万亿，美光一个季度净利 472 亿美元，存储长约被买方要求重谈。电力、内存与推理效率正在互相锁死——看 AI 的景气度，看「单位电力的有效 token」可能比看模型榜单更超前。
 
-**数学的瓶颈已经从「证明」移到「陈述」。** 一周之内我们看到反例、证伪、450 万行 Lean 与只有陈述没有证明的 abc 宣布。形式化验证能核对陈述到证明这一段，却核不了陈述是否忠实于公认猜想；谁来给陈述盖章、谁给优先权仲裁，是一个尚未存在的职业与基础设施。如果你在找工具创业的缝隙，「形式化陈述的第三方校对」值得盯紧。
+**agent 团队的规模已经超过公司人数。** Anthropic 报出 43,000 个 agent 对 5,300 名员工，72% 的 agent 在十人以上的团队里协作，OpenAI 的企业数据里 agentic 产品占输出 token 的 76%，Meta 与摩根大通都在把「一个员工配多个 agent」当默认配置。下一步的问题不是 agent 能不能干活，而是组织如何给一支十倍规模的「虚拟员工」队伍排班、审计与背责——这会催生一类全新的管理工具与岗位。
