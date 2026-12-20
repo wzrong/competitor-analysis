@@ -8,7 +8,7 @@ hide:
 
 # 情报总览
 
-> 全站更新：2026-12-18 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-18，竞品 2026-12-14，市场 2026-07-26，AI 2026-12-18，政策 2026Q1Q2）
+> 全站更新：2026-12-20 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-20，竞品 2026-12-14，市场 2026-07-26，AI 2026-12-19，政策 2026Q1Q2）
 
 [:material-newspaper-variant-multiple: 查看今日情报概要](daily/latest.md){ .md-button .md-button--primary }
 
@@ -30,15 +30,15 @@ hide:
 <section class="home-panel latest-output" markdown>
 ## <span class="section-kicker section-kicker--new">NEW</span> 最新情报
 
-<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-18-行业日情报/">
+<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-20-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>2026-12-18-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
+  <span class="home-feed-body"><strong>2026-12-20-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-18-AI每日简报/">
+<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-19-AI每日简报/">
   <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>2026-12-18-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
+  <span class="home-feed-body"><strong>2026-12-19-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -68,15 +68,15 @@ hide:
 
 <div class="focus-list">
 
-<a class="focus-item home-row--industry" href="industry/日情报/2026-12-18-行业日情报/">
+<a class="focus-item home-row--industry" href="industry/日情报/2026-12-20-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>猿辅导旗下小猿 12-15 发布 AI 学习机 T7（3599 元）...</strong><small>来源：2026-12-18-行业日情报</small></span>
+  <span class="home-feed-body"><strong>自治区五部门印发《自治区&quot;人工智能+教育&quot;行动方...</strong><small>来源：2026-12-20-行业日情报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--ai" href="ai-briefings/2026-12-18-AI每日简报/">
+<a class="focus-item home-row--ai" href="ai-briefings/2026-12-19-AI每日简报/">
   <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>Claude Conjectures：几百条 AI 生成的生物学猜想...</strong><small>来源：2026-12-18-AI每日简报</small></span>
+  <span class="home-feed-body"><strong>Anthropic 扩大 AI 研究保障：下一代 Opus 屏蔽预训...</strong><small>来源：2026-12-19-AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -86,15 +86,15 @@ hide:
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--ai" href="ai-briefings/2026-12-15-AI每日简报/">
-  <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>OpenAI Skydive：用实时视频流接管 Mac，Altman...</strong><small>来源：2026-12-15-AI每日简报</small></span>
+<a class="focus-item home-row--industry" href="industry/日情报/2026-12-18-行业日情报/">
+  <span class="home-feed-tag home-feed-tag--industry">行业</span>
+  <span class="home-feed-body"><strong>猿辅导旗下小猿 12-15 发布 AI 学习机 T7（3599 元）...</strong><small>来源：2026-12-18-行业日情报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--industry" href="industry/日情报/2026-12-15-行业日情报/">
-  <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>18 部门联合印发《家庭教育发展&quot;十五五&quot;规划》...</strong><small>来源：2026-12-15-行业日情报</small></span>
+<a class="focus-item home-row--ai" href="ai-briefings/2026-12-18-AI每日简报/">
+  <span class="home-feed-tag home-feed-tag--ai">AI</span>
+  <span class="home-feed-body"><strong>Claude Conjectures：几百条 AI 生成的生物学猜想...</strong><small>来源：2026-12-18-AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
