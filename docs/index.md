@@ -8,7 +8,7 @@ hide:
 
 # 情报总览
 
-> 全站更新：2026-12-24 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-24，竞品 2026-12-21，市场 2026-07-26，AI 2026-12-24，政策 2026Q1Q2）
+> 全站更新：2026-12-25 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-25，竞品 2026-12-21，市场 2026-07-26，AI 2026-12-25，政策 2026Q1Q2）
 
 [:material-newspaper-variant-multiple: 查看今日情报概要](daily/latest.md){ .md-button .md-button--primary }
 
@@ -30,15 +30,15 @@ hide:
 <section class="home-panel latest-output" markdown>
 ## <span class="section-kicker section-kicker--new">NEW</span> 最新情报
 
-<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-24-行业日情报/">
+<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-25-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>2026-12-24-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
+  <span class="home-feed-body"><strong>2026-12-25-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-24-AI每日简报/">
+<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-25-AI每日简报/">
   <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>2026-12-24-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
+  <span class="home-feed-body"><strong>2026-12-25-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -68,15 +68,15 @@ hide:
 
 <div class="focus-list">
 
-<a class="focus-item home-row--industry" href="industry/日情报/2026-12-24-行业日情报/">
-  <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>小猿专项学与猿辅导 AI 大阅读</strong><small>来源：2026-12-24-行业日情报</small></span>
+<a class="focus-item home-row--ai" href="ai-briefings/2026-12-25-AI每日简报/">
+  <span class="home-feed-tag home-feed-tag--ai">AI</span>
+  <span class="home-feed-body"><strong>OpenAI 完整复盘 EIM-1「智能体婚礼」：17 个智能体、1...</strong><small>来源：2026-12-25-AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--ai" href="ai-briefings/2026-12-24-AI每日简报/">
-  <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>Anthropic「数学金库」：Claude 智能体把量子拓扑整体形...</strong><small>来源：2026-12-24-AI每日简报</small></span>
+<a class="focus-item home-row--industry" href="industry/日情报/2026-12-25-行业日情报/">
+  <span class="home-feed-tag home-feed-tag--industry">行业</span>
+  <span class="home-feed-body"><strong>四问与优质教学素材供给仍有缺口</strong><small>来源：2026-12-25-行业日情报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -92,9 +92,9 @@ hide:
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--industry" href="industry/日情报/2026-12-23-行业日情报/">
+<a class="focus-item home-row--industry" href="industry/日情报/2026-12-24-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>新华每日电讯 12-22《智能何以启迪智慧——AI 赋能基础教育的天...</strong><small>来源：2026-12-23-行业日情报</small></span>
+  <span class="home-feed-body"><strong>小猿专项学与猿辅导 AI 大阅读</strong><small>来源：2026-12-24-行业日情报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
