@@ -18,9 +18,9 @@ hide:
 
 [:material-alert-decagram: __高威胁竞品__<br><span class="home-metric-number home-danger">7</span> <span class="home-danger-label">个重点</span><br><span class="home-muted">希沃 / 猿辅导-飞象老师 / 智学网 / 菁优网 / 教习网 / 好未来-九章爱学 / 21世纪教育网</span>](monitor/index.md)
 
-[:material-target-account: __应对建议（L9）__<br><span class="home-metric-number">68</span> <span class="home-muted">份 · 五线输出</span><br><span class="home-muted">简报 14 · Battlecard 14 · 话术 15 · 教研 20 · 运营 5</span>](actions/index.md)
+[:material-target-account: __应对建议（L9）__<br><span class="home-metric-number">69</span> <span class="home-muted">份 · 五线输出</span><br><span class="home-muted">简报 14 · Battlecard 14 · 话术 15 · 教研 21 · 运营 5</span>](actions/index.md)
 
-[:material-file-document-check: __政策解读__<br><span class="home-metric-number">44</span> <span class="home-muted">份</span><br><span class="home-muted">最新：区域政策对比-2026Q1Q2</span>](policy/index.md)
+[:material-file-document-check: __政策解读__<br><span class="home-metric-number">45</span> <span class="home-muted">份</span><br><span class="home-muted">最新：区域政策对比-2026Q1Q2</span>](policy/index.md)
 
 </div>
 
@@ -68,6 +68,12 @@ hide:
 
 <div class="focus-list">
 
+<a class="focus-item home-row--policy" href="policy/解读/2026-12-25-四川第三批本科高校应用型品牌课程/">
+  <span class="home-feed-tag home-feed-tag--policy">政策</span>
+  <span class="home-feed-body"><strong>25-四川第三批本科高校应用型品牌课程</strong><small>来源：2026-12-25-四川第三批本科高校应用型品牌课程</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
 <a class="focus-item home-row--ai" href="ai-briefings/2026-12-25-AI每日简报/">
   <span class="home-feed-tag home-feed-tag--ai">AI</span>
   <span class="home-feed-body"><strong>OpenAI 完整复盘 EIM-1「智能体婚礼」：17 个智能体、1...</strong><small>来源：2026-12-25-AI每日简报</small></span>
@@ -83,12 +89,6 @@ hide:
 <a class="focus-item home-row--competitor" href="monitor/2026-12-21-竞品周情报/">
   <span class="home-feed-tag home-feed-tag--competitor">竞品</span>
   <span class="home-feed-body"><strong>查看 2026-12-21-竞品周情报，跟踪 Tier...</strong><small>来源：2026-12-21-竞品周情报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--policy" href="policy/解读/2026-12-21-河南第三批人工智能教育领航计划拟立项/">
-  <span class="home-feed-tag home-feed-tag--policy">政策</span>
-  <span class="home-feed-body"><strong>21-河南第三批人工智能教育领航计划拟立项</strong><small>来源：2026-12-21-河南第三批人工智能教育领航计划拟立项</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -165,7 +165,7 @@ hide:
 
 <a class="role-card role-card--teaching" href="actions/teaching-cards/">
   <strong>教研</strong>
-  <span>教研参考卡 · 20 份</span>
+  <span>教研参考卡 · 21 份</span>
 </a>
 
 <a class="role-card role-card--operation" href="actions/operation-cards/">
