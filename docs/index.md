@@ -8,7 +8,7 @@ hide:
 
 # 情报总览
 
-> 全站更新：2026-12-25 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-25，竞品 2026-12-21，市场 2026-07-26，AI 2026-12-25，政策 2026Q1Q2）
+> 全站更新：2026-12-28 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-28，竞品 2026-12-28，市场 2026-07-26，AI 2026-12-28，政策 2026Q1Q2）
 
 [:material-newspaper-variant-multiple: 查看今日情报概要](daily/latest.md){ .md-button .md-button--primary }
 
@@ -16,7 +16,7 @@ hide:
 
 [:material-database-search: __竞品库__<br><span class="home-metric-number">185</span> <span class="home-muted">家</span><br><span class="home-muted">Tier 1 · 11 / Tier 2 · 24 / 观察池 · 150+</span>](competitors/index.md)
 
-[:material-alert-decagram: __高威胁竞品__<br><span class="home-metric-number home-danger">7</span> <span class="home-danger-label">个重点</span><br><span class="home-muted">希沃 / 猿辅导-飞象老师 / 智学网 / 菁优网 / 教习网 / 好未来-九章爱学 / 21世纪教育网</span>](monitor/index.md)
+[:material-alert-decagram: __高威胁竞品__<br><span class="home-metric-number home-danger">7</span> <span class="home-danger-label">个重点</span><br><span class="home-muted">菁优网 / 教习网 / 希沃 / 猿辅导-飞象老师 / 智学网 / 好未来-九章爱学 / 21世纪教育网</span>](monitor/index.md)
 
 [:material-target-account: __应对建议（L9）__<br><span class="home-metric-number">69</span> <span class="home-muted">份 · 五线输出</span><br><span class="home-muted">简报 14 · Battlecard 14 · 话术 15 · 教研 21 · 运营 5</span>](actions/index.md)
 
@@ -30,21 +30,21 @@ hide:
 <section class="home-panel latest-output" markdown>
 ## <span class="section-kicker section-kicker--new">NEW</span> 最新情报
 
-<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-25-行业日情报/">
+<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-28-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>2026-12-25-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-25-AI每日简报/">
-  <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>2026-12-25-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
+  <span class="home-feed-body"><strong>2026-12-28-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
 <a class="home-feed-item home-row--competitor" href="monitor/">
   <span class="home-feed-tag home-feed-tag--competitor">竞品</span>
-  <span class="home-feed-body"><strong>2026-12-21-竞品周情报</strong><small>竞争分析 / 竞品周情报</small></span>
+  <span class="home-feed-body"><strong>2026-12-28-竞品周情报</strong><small>竞争分析 / 竞品周情报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
+<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-28-AI每日简报/">
+  <span class="home-feed-tag home-feed-tag--ai">AI</span>
+  <span class="home-feed-body"><strong>2026-12-28-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -68,33 +68,33 @@ hide:
 
 <div class="focus-list">
 
+<a class="focus-item home-row--competitor" href="monitor/2026-12-28-竞品周情报/">
+  <span class="home-feed-tag home-feed-tag--competitor">竞品</span>
+  <span class="home-feed-body"><strong>查看 2026-12-28-竞品周情报，跟踪 Tier...</strong><small>来源：2026-12-28-竞品周情报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
+<a class="focus-item home-row--industry" href="industry/日情报/2026-12-28-行业日情报/">
+  <span class="home-feed-tag home-feed-tag--industry">行业</span>
+  <span class="home-feed-body"><strong>《广东省教育发展&quot;十五五&quot;规划》12-25 印发...</strong><small>来源：2026-12-28-行业日情报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
+<a class="focus-item home-row--ai" href="ai-briefings/2026-12-28-AI每日简报/">
+  <span class="home-feed-tag home-feed-tag--ai">AI</span>
+  <span class="home-feed-body"><strong>OpenAI 宣称证明强 BSD 猜想：距弱形式仅隔 6 天，同批还...</strong><small>来源：2026-12-28-AI每日简报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
 <a class="focus-item home-row--policy" href="policy/解读/2026-12-25-四川第三批本科高校应用型品牌课程/">
   <span class="home-feed-tag home-feed-tag--policy">政策</span>
   <span class="home-feed-body"><strong>25-四川第三批本科高校应用型品牌课程</strong><small>来源：2026-12-25-四川第三批本科高校应用型品牌课程</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--ai" href="ai-briefings/2026-12-25-AI每日简报/">
-  <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>OpenAI 完整复盘 EIM-1「智能体婚礼」：17 个智能体、1...</strong><small>来源：2026-12-25-AI每日简报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--industry" href="industry/日情报/2026-12-25-行业日情报/">
-  <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>四问与优质教学素材供给仍有缺口</strong><small>来源：2026-12-25-行业日情报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--competitor" href="monitor/2026-12-21-竞品周情报/">
-  <span class="home-feed-tag home-feed-tag--competitor">竞品</span>
-  <span class="home-feed-body"><strong>查看 2026-12-21-竞品周情报，跟踪 Tier...</strong><small>来源：2026-12-21-竞品周情报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--industry" href="industry/日情报/2026-12-24-行业日情报/">
-  <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>小猿专项学与猿辅导 AI 大阅读</strong><small>来源：2026-12-24-行业日情报</small></span>
+<a class="focus-item home-row--market" href="market/周报/2026-07-26-市场监测周报/">
+  <span class="home-feed-tag home-feed-tag--market">市场</span>
+  <span class="home-feed-body"><strong>黑龙江连续第 5 期零记录，且是全品类零记录</strong><small>来源：2026-07-26-市场监测周报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -109,33 +109,33 @@ hide:
 [查看全部 →](competitors/index.md)
 </div>
 
-<a class="threat-row home-row--danger" href="competitors/seewo/">
-  <span class="threat-avatar threat-avatar--tone-1">希</span>
-  <span class="threat-body"><strong>希沃</strong><small>重要信号 · 硬件+AI备课/课堂 · 视源股份 · 2026-07-13 H1业绩预告+三次递表港交所（L1资本动态更新）</small></span>
-  <span class="threat-level threat-level--high">高 ↑</span>
-</a>
-
-<a class="threat-row home-row--danger" href="competitors/yuanfudao-feixiang/">
-  <span class="threat-avatar threat-avatar--tone-2">猿</span>
-  <span class="threat-body"><strong>猿辅导-飞象老师</strong><small>重要信号 · AI备课/课件 · 猿力科技 · 2026-07-27 AI大阅读内测数据首次公开（主动阅读时长+67%）</small></span>
-  <span class="threat-level threat-level--high">高 ↑</span>
-</a>
-
-<a class="threat-row home-row--danger" href="competitors/zhixue/">
-  <span class="threat-avatar threat-avatar--tone-3">智</span>
-  <span class="threat-body"><strong>智学网</strong><small>重要信号 · AI精准教学 · 科大讯飞 · 2026-07-27 H1爆发（批阅机+1471%/星光教师+3000%）+ L2/L4/L5更新，竞争强度升🔥</small></span>
-  <span class="threat-level threat-level--high">高 ↑</span>
-</a>
-
 <a class="threat-row home-row--danger" href="competitors/jyeoo/">
-  <span class="threat-avatar threat-avatar--tone-4">菁</span>
+  <span class="threat-avatar threat-avatar--tone-1">菁</span>
   <span class="threat-body"><strong>菁优网</strong><small>重要信号 · 资源/题库 · 菁优智慧教育 · 2026-05-23 四维度深度分析</small></span>
   <span class="threat-level threat-level--high">高 ↑</span>
 </a>
 
 <a class="threat-row home-row--danger" href="competitors/51jiaoxi/">
-  <span class="threat-avatar threat-avatar--tone-5">教</span>
+  <span class="threat-avatar threat-avatar--tone-2">教</span>
   <span class="threat-body"><strong>教习网</strong><small>重要信号 · 资源/题库 · 深圳教习网 · 2026-05-23 四维度深度分析</small></span>
+  <span class="threat-level threat-level--high">高 ↑</span>
+</a>
+
+<a class="threat-row home-row--danger" href="competitors/seewo/">
+  <span class="threat-avatar threat-avatar--tone-3">希</span>
+  <span class="threat-body"><strong>希沃</strong><small>重要信号 · 硬件+AI备课/课堂 · 视源股份 · 2026-07-13 H1业绩预告+三次递表港交所（L1资本动态更新）</small></span>
+  <span class="threat-level threat-level--high">高 ↑</span>
+</a>
+
+<a class="threat-row home-row--danger" href="competitors/yuanfudao-feixiang/">
+  <span class="threat-avatar threat-avatar--tone-4">猿</span>
+  <span class="threat-body"><strong>猿辅导-飞象老师</strong><small>重要信号 · AI备课/课件 · 猿力科技 · 2026-07-27 AI大阅读内测数据首次公开（主动阅读时长+67%）</small></span>
+  <span class="threat-level threat-level--high">高 ↑</span>
+</a>
+
+<a class="threat-row home-row--danger" href="competitors/zhixue/">
+  <span class="threat-avatar threat-avatar--tone-5">智</span>
+  <span class="threat-body"><strong>智学网</strong><small>重要信号 · AI精准教学 · 科大讯飞 · 2026-07-27 H1爆发（批阅机+1471%/星光教师+3000%）+ L2/L4/L5更新，竞争强度升🔥</small></span>
   <span class="threat-level threat-level--high">高 ↑</span>
 </a>
 
