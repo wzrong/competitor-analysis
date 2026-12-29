@@ -18,9 +18,9 @@ hide:
 
 [:material-alert-decagram: __高威胁竞品__<br><span class="home-metric-number home-danger">7</span> <span class="home-danger-label">个重点</span><br><span class="home-muted">菁优网 / 教习网 / 希沃 / 猿辅导-飞象老师 / 智学网 / 好未来-九章爱学 / 21世纪教育网</span>](monitor/index.md)
 
-[:material-target-account: __应对建议（L9）__<br><span class="home-metric-number">69</span> <span class="home-muted">份 · 五线输出</span><br><span class="home-muted">简报 14 · Battlecard 14 · 话术 15 · 教研 21 · 运营 5</span>](actions/index.md)
+[:material-target-account: __应对建议（L9）__<br><span class="home-metric-number">70</span> <span class="home-muted">份 · 五线输出</span><br><span class="home-muted">简报 14 · Battlecard 14 · 话术 15 · 教研 22 · 运营 5</span>](actions/index.md)
 
-[:material-file-document-check: __政策解读__<br><span class="home-metric-number">45</span> <span class="home-muted">份</span><br><span class="home-muted">最新：区域政策对比-2026Q1Q2</span>](policy/index.md)
+[:material-file-document-check: __政策解读__<br><span class="home-metric-number">47</span> <span class="home-muted">份</span><br><span class="home-muted">最新：区域政策对比-2026Q1Q2</span>](policy/index.md)
 
 </div>
 
@@ -80,21 +80,21 @@ hide:
   <span class="home-feed-arrow">→</span>
 </a>
 
+<a class="focus-item home-row--policy" href="policy/解读/2026-12-28-全民科学素质行动规划纲要实施方案/">
+  <span class="home-feed-tag home-feed-tag--policy">政策</span>
+  <span class="home-feed-body"><strong>28-全民科学素质行动规划纲要实施方案</strong><small>来源：2026-12-28-全民科学素质行动规划纲要实施方案</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
 <a class="focus-item home-row--ai" href="ai-briefings/2026-12-28-AI每日简报/">
   <span class="home-feed-tag home-feed-tag--ai">AI</span>
   <span class="home-feed-body"><strong>OpenAI 宣称证明强 BSD 猜想：距弱形式仅隔 6 天，同批还...</strong><small>来源：2026-12-28-AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--policy" href="policy/解读/2026-12-25-四川第三批本科高校应用型品牌课程/">
+<a class="focus-item home-row--policy" href="policy/解读/2026-12-28-义务教育薄弱环节改善与能力提升/">
   <span class="home-feed-tag home-feed-tag--policy">政策</span>
-  <span class="home-feed-body"><strong>25-四川第三批本科高校应用型品牌课程</strong><small>来源：2026-12-25-四川第三批本科高校应用型品牌课程</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--market" href="market/周报/2026-07-26-市场监测周报/">
-  <span class="home-feed-tag home-feed-tag--market">市场</span>
-  <span class="home-feed-body"><strong>黑龙江连续第 5 期零记录，且是全品类零记录</strong><small>来源：2026-07-26-市场监测周报</small></span>
+  <span class="home-feed-body"><strong>28-义务教育薄弱环节改善与能力提升</strong><small>来源：2026-12-28-义务教育薄弱环节改善与能力提升</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -165,7 +165,7 @@ hide:
 
 <a class="role-card role-card--teaching" href="actions/teaching-cards/">
   <strong>教研</strong>
-  <span>教研参考卡 · 21 份</span>
+  <span>教研参考卡 · 22 份</span>
 </a>
 
 <a class="role-card role-card--operation" href="actions/operation-cards/">
