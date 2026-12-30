@@ -8,7 +8,7 @@ hide:
 
 # 情报总览
 
-> 全站更新：2026-12-28 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-28，竞品 2026-12-28，市场 2026-07-26，AI 2026-12-28，政策 2026Q1Q2）
+> 全站更新：2026-12-30 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-30，竞品 2026-12-28，市场 2026-07-26，AI 2026-12-30，政策 2026Q1Q2）
 
 [:material-newspaper-variant-multiple: 查看今日情报概要](daily/latest.md){ .md-button .md-button--primary }
 
@@ -20,7 +20,7 @@ hide:
 
 [:material-target-account: __应对建议（L9）__<br><span class="home-metric-number">70</span> <span class="home-muted">份 · 五线输出</span><br><span class="home-muted">简报 14 · Battlecard 14 · 话术 15 · 教研 22 · 运营 5</span>](actions/index.md)
 
-[:material-file-document-check: __政策解读__<br><span class="home-metric-number">47</span> <span class="home-muted">份</span><br><span class="home-muted">最新：区域政策对比-2026Q1Q2</span>](policy/index.md)
+[:material-file-document-check: __政策解读__<br><span class="home-metric-number">48</span> <span class="home-muted">份</span><br><span class="home-muted">最新：区域政策对比-2026Q1Q2</span>](policy/index.md)
 
 </div>
 
@@ -30,21 +30,21 @@ hide:
 <section class="home-panel latest-output" markdown>
 ## <span class="section-kicker section-kicker--new">NEW</span> 最新情报
 
-<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-28-行业日情报/">
+<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-30-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>2026-12-28-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
+  <span class="home-feed-body"><strong>2026-12-30-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
+<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-30-AI每日简报/">
+  <span class="home-feed-tag home-feed-tag--ai">AI</span>
+  <span class="home-feed-body"><strong>2026-12-30-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
 <a class="home-feed-item home-row--competitor" href="monitor/">
   <span class="home-feed-tag home-feed-tag--competitor">竞品</span>
   <span class="home-feed-body"><strong>2026-12-28-竞品周情报</strong><small>竞争分析 / 竞品周情报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-28-AI每日简报/">
-  <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>2026-12-28-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -68,33 +68,33 @@ hide:
 
 <div class="focus-list">
 
+<a class="focus-item home-row--industry" href="industry/日情报/2026-12-30-行业日情报/">
+  <span class="home-feed-tag home-feed-tag--industry">行业</span>
+  <span class="home-feed-body"><strong>多知年度盘点：2026 年教育 AI 采购 28.75 亿元——下半...</strong><small>来源：2026-12-30-行业日情报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
+<a class="focus-item home-row--policy" href="policy/解读/2026-12-29-2027年教育设备更新/">
+  <span class="home-feed-tag home-feed-tag--policy">政策</span>
+  <span class="home-feed-body"><strong>29-2027年教育设备更新</strong><small>来源：2026-12-29-2027年教育设备更新</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
 <a class="focus-item home-row--competitor" href="monitor/2026-12-28-竞品周情报/">
   <span class="home-feed-tag home-feed-tag--competitor">竞品</span>
   <span class="home-feed-body"><strong>查看 2026-12-28-竞品周情报，跟踪 Tier...</strong><small>来源：2026-12-28-竞品周情报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--industry" href="industry/日情报/2026-12-28-行业日情报/">
-  <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>《广东省教育发展&quot;十五五&quot;规划》12-25 印发...</strong><small>来源：2026-12-28-行业日情报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--policy" href="policy/解读/2026-12-28-全民科学素质行动规划纲要实施方案/">
-  <span class="home-feed-tag home-feed-tag--policy">政策</span>
-  <span class="home-feed-body"><strong>28-全民科学素质行动规划纲要实施方案</strong><small>来源：2026-12-28-全民科学素质行动规划纲要实施方案</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--ai" href="ai-briefings/2026-12-28-AI每日简报/">
+<a class="focus-item home-row--ai" href="ai-briefings/2026-12-30-AI每日简报/">
   <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>OpenAI 宣称证明强 BSD 猜想：距弱形式仅隔 6 天，同批还...</strong><small>来源：2026-12-28-AI每日简报</small></span>
+  <span class="home-feed-body"><strong>匿名者发布 Langlands 纲领 Lean 证明：1816 万行...</strong><small>来源：2026-12-30-AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--policy" href="policy/解读/2026-12-28-义务教育薄弱环节改善与能力提升/">
-  <span class="home-feed-tag home-feed-tag--policy">政策</span>
-  <span class="home-feed-body"><strong>28-义务教育薄弱环节改善与能力提升</strong><small>来源：2026-12-28-义务教育薄弱环节改善与能力提升</small></span>
+<a class="focus-item home-row--ai" href="ai-briefings/2026-12-29-AI每日简报/">
+  <span class="home-feed-tag home-feed-tag--ai">AI</span>
+  <span class="home-feed-body"><strong>人工智能法草案首次提请全国人大常委会审议：6 章 81 条，确立分级...</strong><small>来源：2026-12-29-AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
