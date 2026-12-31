@@ -8,7 +8,7 @@ hide:
 
 # 情报总览
 
-> 全站更新：2026-12-30 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-30，竞品 2026-12-28，市场 2026-07-26，AI 2026-12-30，政策 2026Q1Q2）
+> 全站更新：2026-12-31 · 行业 / 竞品 / 市场 / AI / 政策已同步（行业 2026-12-31，竞品 2026-12-28，市场 2026-07-26，AI 2026-12-31，政策 2026Q1Q2）
 
 [:material-newspaper-variant-multiple: 查看今日情报概要](daily/latest.md){ .md-button .md-button--primary }
 
@@ -18,9 +18,9 @@ hide:
 
 [:material-alert-decagram: __高威胁竞品__<br><span class="home-metric-number home-danger">7</span> <span class="home-danger-label">个重点</span><br><span class="home-muted">菁优网 / 教习网 / 希沃 / 猿辅导-飞象老师 / 智学网 / 好未来-九章爱学 / 21世纪教育网</span>](monitor/index.md)
 
-[:material-target-account: __应对建议（L9）__<br><span class="home-metric-number">70</span> <span class="home-muted">份 · 五线输出</span><br><span class="home-muted">简报 14 · Battlecard 14 · 话术 15 · 教研 22 · 运营 5</span>](actions/index.md)
+[:material-target-account: __应对建议（L9）__<br><span class="home-metric-number">71</span> <span class="home-muted">份 · 五线输出</span><br><span class="home-muted">简报 14 · Battlecard 14 · 话术 15 · 教研 23 · 运营 5</span>](actions/index.md)
 
-[:material-file-document-check: __政策解读__<br><span class="home-metric-number">48</span> <span class="home-muted">份</span><br><span class="home-muted">最新：区域政策对比-2026Q1Q2</span>](policy/index.md)
+[:material-file-document-check: __政策解读__<br><span class="home-metric-number">50</span> <span class="home-muted">份</span><br><span class="home-muted">最新：区域政策对比-2026Q1Q2</span>](policy/index.md)
 
 </div>
 
@@ -30,15 +30,15 @@ hide:
 <section class="home-panel latest-output" markdown>
 ## <span class="section-kicker section-kicker--new">NEW</span> 最新情报
 
-<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-30-行业日情报/">
+<a class="home-feed-item home-row--industry" href="industry/日情报/2026-12-31-行业日情报/">
   <span class="home-feed-tag home-feed-tag--industry">行业</span>
-  <span class="home-feed-body"><strong>2026-12-30-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
+  <span class="home-feed-body"><strong>2026-12-31-行业日情报</strong><small>行业情报 · 含对学科网的影响分析</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-30-AI每日简报/">
+<a class="home-feed-item home-row--ai" href="ai-briefings/2026-12-31-AI每日简报/">
   <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>2026-12-30-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
+  <span class="home-feed-body"><strong>2026-12-31-AI每日简报</strong><small>外部技术动态 · AI每日简报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -74,6 +74,12 @@ hide:
   <span class="home-feed-arrow">→</span>
 </a>
 
+<a class="focus-item home-row--ai" href="ai-briefings/2026-12-31-AI每日简报/">
+  <span class="home-feed-tag home-feed-tag--ai">AI</span>
+  <span class="home-feed-body"><strong>SpaceX 被曝秘密用 Anthropic 模型训练 Grok：一...</strong><small>来源：2026-12-31-AI每日简报</small></span>
+  <span class="home-feed-arrow">→</span>
+</a>
+
 <a class="focus-item home-row--policy" href="policy/解读/2026-12-29-2027年教育设备更新/">
   <span class="home-feed-tag home-feed-tag--policy">政策</span>
   <span class="home-feed-body"><strong>29-2027年教育设备更新</strong><small>来源：2026-12-29-2027年教育设备更新</small></span>
@@ -86,15 +92,9 @@ hide:
   <span class="home-feed-arrow">→</span>
 </a>
 
-<a class="focus-item home-row--ai" href="ai-briefings/2026-12-30-AI每日简报/">
-  <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>匿名者发布 Langlands 纲领 Lean 证明：1816 万行...</strong><small>来源：2026-12-30-AI每日简报</small></span>
-  <span class="home-feed-arrow">→</span>
-</a>
-
-<a class="focus-item home-row--ai" href="ai-briefings/2026-12-29-AI每日简报/">
-  <span class="home-feed-tag home-feed-tag--ai">AI</span>
-  <span class="home-feed-body"><strong>人工智能法草案首次提请全国人大常委会审议：6 章 81 条，确立分级...</strong><small>来源：2026-12-29-AI每日简报</small></span>
+<a class="focus-item home-row--industry" href="industry/日情报/2026-12-31-行业日情报/">
+  <span class="home-feed-tag home-feed-tag--industry">行业</span>
+  <span class="home-feed-body"><strong>&quot;央馆人工智能课程&quot;规模化应用第五期试点在连云港...</strong><small>来源：2026-12-31-行业日情报</small></span>
   <span class="home-feed-arrow">→</span>
 </a>
 
@@ -165,7 +165,7 @@ hide:
 
 <a class="role-card role-card--teaching" href="actions/teaching-cards/">
   <strong>教研</strong>
-  <span>教研参考卡 · 22 份</span>
+  <span>教研参考卡 · 23 份</span>
 </a>
 
 <a class="role-card role-card--operation" href="actions/operation-cards/">
